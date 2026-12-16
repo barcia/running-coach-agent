@@ -10,7 +10,7 @@ Clone the repository and register the checkout as a skill in your agent, followi
 git clone https://github.com/barcia/running-coach-skill.git
 ```
 
-The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`references/`](references/) alongside `SKILL.md` if your client installs skills by copying or packaging their files. The coaching instructions and references are written in Spanish.
+The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`references/`](references/) alongside `SKILL.md` if your client installs skills by copying or packaging their files.
 
 ## Optional integrations
 
@@ -20,6 +20,8 @@ The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`r
 | The host's persistent memory | The **Athlete** profile, including goals, the current block, and training insights | The coach provides an updated profile for the athlete to keep and reuse |
 
 The coach reads the relevant data from whatever sources the host makes available and shares the detailed seven-day plan in the conversation. The [Garmin connector reference](references/conector-garmin.md) applies only when querying a Garmin connector.
+
+If you use Garmin Connect and want to make its data available to your agent, [Garmin MCP](https://github.com/barcia/garmin-mcp) is an optional connector.
 
 ## Upgrading from 2.0
 

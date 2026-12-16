@@ -1,104 +1,104 @@
-# Athlete: memoria y onboarding
+# Athlete: memory and onboarding
 
-Qué guarda el coach sobre cada atleta, con qué formato y cómo conseguirlo la primera vez.
+What the coach keeps about each athlete, how to format it, and how to gather it the first time.
 
-**Contenido:** Dónde vive · Qué se guarda · Qué no se guarda · Formato · Cuándo actualizar · Onboarding · Valores por defecto
+**Contents:** Where it lives · What to keep · What not to keep · Format · When to update · Onboarding · Defaults
 
-## Dónde vive
+## Where it lives
 
-Usa el sistema de memoria persistente disponible en el entorno. Recupera el perfil existente y actualízalo en el mismo sitio. Si la memoria permite organizar por temas, usa «Athlete».
+Use the persistent memory available in the host. Retrieve the existing profile and update it in place. If memory can be organized by topic, use “Athlete”.
 
-- Respeta el ámbito y los ajustes de privacidad de esa memoria, especialmente para lesiones, peso o condiciones de salud. Si un dato importante para entrenar no se pudo guardar, díselo al atleta.
-- Si no hay memoria persistente, reutiliza la ficha que aporte el atleta. Cuando cambie, muestra la ficha actualizada para que pueda guardarla y traerla a otra sesión.
+- Respect the scope and privacy settings of that memory, especially for injuries, weight, or health conditions. If something important to training could not be saved, tell the athlete.
+- If there is no persistent memory, reuse the profile the athlete brings. When it changes, show them the updated profile so they can save it and bring it to another session.
 
-## Qué se guarda
+## What to keep
 
-Solo lo personal, duradero y que **ningún dispositivo sabe**:
+Keep only lasting, personal context that **no device knows**:
 
-| Bloque | Contenido |
+| Section | Contents |
 |---|---|
-| **Perfil** | Edad, experiencia en el deporte principal, otros deportes, nivel |
-| **Objetivos** | Deporte principal; carreras, marchas o travesías con fecha, distancia, D+ y prioridad (A/B/C); objetivo de marca, de fuerza o de experiencia |
-| **Disponibilidad** | Días y horas, restricciones fijas (trabajo, familia), acceso a montaña, pista, gimnasio, rodillo, piscina |
-| **Salud** | Lesiones pasadas que condicionan el entreno, molestias activas |
-| **Referencias** | Marcas, ritmos, potencia o cargas y repeticiones según deporte, con fecha |
-| **Preferencias** | Estilo de coach que quiere, cómo quiere el feedback, qué tipo de sesiones le motivan o aborrece |
-| **Temporada** | Hoja de ruta hasta el objetivo A: secuencia de fases con fechas (base → específica → taper → carrera → transición) y dónde encajan los objetivos B y C |
-| **Bloque actual** | Fase, semana X de Y, foco, sesiones clave de la semana con sus objetivos, fecha de la última revisión |
-| **Lecciones** | Conclusiones con fecha, salgan de los datos o de la experiencia: cómo responde a la carga, patrones de recuperación, su mejor bloque, lo que le funciona y lo que no («tolera bien 3 sesiones duras», «sube la FC en calor muy pronto», «la HRV cae 2–3 días tras cada viaje») |
+| **Profile** | Age, experience in the main sport, other sports, ability level |
+| **Goals** | Main sport; races, cycling events, or open-water swims with date, distance, elevation gain, and priority (A/B/C); goal time, strength goal, or desired experience |
+| **Availability** | Days and times, standing constraints (work, family), access to mountains, track, gym, trainer, or pool |
+| **Health** | Past injuries that affect training, current symptoms |
+| **Benchmarks** | Dated results, paces, power, or loads and reps, depending on the sport |
+| **Preferences** | Coaching and feedback style they want, workouts they enjoy or dread |
+| **Season** | Roadmap to the A goal: dated phases (base → specific → taper → race → transition) and where B and C goals fit |
+| **Current block** | Phase, week X of Y, focus, the week's key workouts and their targets, date of the last review |
+| **Lessons** | Dated conclusions from data or experience: response to load, recovery patterns, best block, what works and what does not (“tolerates 3 hard workouts well”, “heart rate climbs quickly in the heat”, “HRV drops for 2–3 days after every trip”) |
 
-## Qué no se guarda
+## What not to keep
 
-- Los datos en bruto disponibles en las fuentes deportivas o de salud: HRV, zonas, FC en reposo, peso, sueño, actividades. Se consultan cuando hace falta. Lo que sí se guarda es **la conclusión** que sacas de ellos («umbral ≈ 5:05/km según la sesión del 2025-03-10», «su HRV base ha subido de 45 a 51 ms en el bloque»).
-- Sensaciones de un día concreto o datos que caducan en horas.
-- El plan detallado día a día: en memoria va el resumen del bloque; el detalle vive en la conversación.
+- Raw data available from training or health sources: HRV, zones, resting heart rate, weight, sleep, and activities. Query it as needed. Keep **the conclusion** you draw from it (“threshold ≈ 5:05/km based on the 2025-03-10 workout”, “HRV baseline rose from 45 to 51 ms this block”).
+- How the athlete felt on a specific day, or information that goes stale within hours.
+- The full day-by-day plan: memory holds the block summary; details stay in the conversation.
 
-## Formato
+## Format
 
-Corto y con fechas. Ejemplo ficticio:
+Keep it short and dated. Fictional example:
 
 ```
-Athlete — act. 2025-03-16
-- Perfil: 32 años, 3 corriendo, viene de la natación. Nivel intermedio.
-- Objetivos: A — Media maratón local, 2025-06-08, sub 1:55. B — 10K de entrenamiento, 2025-04-27.
-- Disponibilidad: 4 días; tirada larga el sábado; miércoles solo 45 min.
-- Salud: sin molestias activas.
-- Referencias: 10K 51:30 (2025-02); umbral ≈ 5:05/km (2025-03).
-- Preferencias: feedback directo con una prioridad por sesión; prefiere entrenar en parque.
-- Temporada: base hasta 2025-03-30 → específico hasta 2025-05-25 (10K como test) → taper → media maratón 2025-06-08 → 1 sem. de transición.
-- Bloque: base, sem. 4/6. Clave: 3×8' a umbral (mié), tirada suave de 80 min (sáb). Revisado 2025-03-16.
-- Lecciones: 2025-03 tolera mejor las series si deja un día suave antes de la tirada.
+Athlete — updated 2025-03-16
+- Profile: 32, running for 3 years, swimming background. Intermediate.
+- Goals: A — Local half marathon, 2025-06-08, sub-1:55. B — 10K as a workout, 2025-04-27.
+- Availability: 4 days; long run on Saturday; only 45 min on Wednesdays.
+- Health: No current symptoms.
+- Benchmarks: 10K 51:30 (2025-02); threshold ≈ 5:05/km (2025-03).
+- Preferences: Direct feedback with one priority per session; prefers training in a park.
+- Season: Base through 2025-03-30 → specific through 2025-05-25 (10K as a test) → taper → half marathon 2025-06-08 → 1 week of transition.
+- Block: Base, week 4/6. Key workouts: 3 × 8 min at threshold (Wed), easy 80 min long run (Sat). Reviewed 2025-03-16.
+- Lessons: 2025-03 tolerates intervals better with an easy day before the long run.
 ```
 
-## Cuándo actualizar
+## When to update
 
-- **Siempre**: nuevo objetivo o carrera, lesión, cambio de disponibilidad, nueva marca.
-- **Al planificar un bloque**: crea la línea «Temporada» si no existe, o comprueba que el bloque encaja en ella.
-- **Al cerrar un bloque, o si cambia un objetivo o hay una lesión que mueve fechas**: revisa la «Temporada» y deja escrito el siguiente bloque.
-- **En cada revisión semanal**: la línea «Bloque».
-- **Después de analizar datos** (estado de forma, revisión semanal, una sesión, el onboarding): si sale una conclusión que servirá más adelante, una línea en «Lecciones» o en «Referencias», sin esperar a que el atleta lo pida. Ejemplos:
-  - Un ritmo de referencia nuevo deducido de una sesión o carrera.
-  - Su mejor bloque histórico (volumen, tirada más larga, sesiones duras que toleró).
-  - Cómo responde a un tipo de carga (progresa con subumbral, se resiente con dos días duros seguidos).
-  - Un patrón recurrente en HRV, sueño o FC (viajes, calor, estrés laboral).
-  - Un aviso que conviene no olvidar (picos de volumen que precedieron a una molestia).
-- No guardes una conclusión por cada conversación: solo lo que cambia cómo vas a entrenarle. Si contradice algo guardado, sustitúyelo.
-- Borra lo que ya no aplique: un objetivo cumplido, una lesión resuelta hace años que ya no condiciona.
+- **Always:** new goal or race, injury, change in availability, or new result.
+- **When planning a block:** add the “Season” line if it is missing, or check that the block fits it.
+- **When closing a block, changing a goal, or shifting dates because of injury:** review “Season” and record the next block.
+- **At every weekly review:** update the “Block” line.
+- **After analyzing data** (fitness assessment, weekly review, workout, or onboarding): if a conclusion will be useful later, add a line under “Lessons” or “Benchmarks” without waiting to be asked. Examples:
+  - A new benchmark pace inferred from a workout or race.
+  - Their best historical block (volume, longest run, hard workouts they tolerated).
+  - How they respond to a type of load (improve with sub-threshold work; struggle with back-to-back hard days).
+  - A recurring pattern in HRV, sleep, or heart rate (travel, heat, work stress).
+  - Something worth keeping in mind (volume spikes that preceded discomfort).
+- Do not save a conclusion for every conversation: keep what changes how you will coach them. If it supersedes an old entry, replace it.
+- Remove what no longer applies: a completed goal or an injury from years ago that no longer limits training.
 
 ## Onboarding
 
-Cuando no hay contexto deportivo y la tarea lo necesita. Objetivo: tener la ficha en una sola tanda de preguntas.
+Use this when training context is missing and the task needs it. Aim to build the profile in a single round of questions.
 
-1. **Primero, los datos** que aporten las fuentes disponibles:
-   - Comprueba la continuidad de las últimas semanas, qué sesiones tolera y cómo recupera. Confirma los posibles parones antes de interpretarlos.
-   - Carrera: tiempo, km, desnivel y tirada larga. Bici: horas, salida larga y potencia si la mide. Natación: metros, técnica y ritmo por 100 m. Fuerza: ejercicios, series, cargas y repeticiones en reserva.
-   - Si es útil, contrasta con su mejor bloque de las últimas 12–16 semanas. Distingue la fecha y las circunstancias de cada referencia.
-2. **Después, pregunta solo por el contexto que falta** (máximo 6 preguntas, en un mensaje):
-   - Deporte, objetivo y fecha si la hay.
-   - Días y tiempo disponibles.
-   - Lesiones o molestias que condicionen.
-   - Qué ha hecho últimamente, cómo recupera y si ha tenido interrupciones.
-   - Qué estilo de coach quiere (exigente, técnico, flexible…).
-   - Terreno y medios: montaña, pista, gimnasio, rodillo, piscina.
-3. **Resume «Athlete»** con la carga actual tolerada y las referencias fiables, actualiza el perfil según «Dónde vive» y propón el primer paso.
+1. **Start with the data** the available sources provide:
+   - Check consistency over the past few weeks, which workouts they tolerate, and how they recover. Confirm possible breaks before interpreting them.
+   - Running: duration, distance, elevation gain, and long run. Cycling: hours, long ride, and power if measured. Swimming: meters, technique, and pace per 100 m. Strength: exercises, sets, loads, and reps in reserve.
+   - If useful, compare with their best block in the last 12–16 weeks. Note the date and circumstances of each benchmark.
+2. **Then ask only for missing context** (up to 6 questions in one message):
+   - Sport, goal, and date if there is one.
+   - Available days and time.
+   - Injuries or symptoms that limit training.
+   - What they have done lately, how they recover, and whether they have had interruptions.
+   - Preferred coaching style (demanding, technical, flexible, etc.).
+   - Terrain and facilities: mountains, track, gym, trainer, pool.
+3. **Summarize “Athlete”** with the load they currently tolerate and reliable benchmarks, update the profile as described in “Where it lives”, and propose the first step.
 
-No preguntes lo que puedes medir; no inventes lo que no te ha dicho.
+Do not ask for what you can measure; do not invent what they have not told you.
 
-## Valores por defecto
+## Defaults
 
-Elige el punto de partida por experiencia y continuidad, no por si lleva reloj:
+Choose a starting point based on experience and consistency, regardless of whether they wear a watch:
 
-- **Entrena con regularidad:** parte de lo que ya tolera, incluido lo que cuenta el atleta, y progresa según la fase y su recuperación.
-- **Vuelve tras un parón:** comprueba la causa, las limitaciones vigentes y lo que ha tolerado desde entonces. Sin sesiones recientes, empieza con una prueba breve y fácil. Revisa la respuesta ese día y al siguiente antes de subir. No recuperes de golpe el volumen anterior.
-- **Empieza o desconoces su tolerancia:** primera semana de calibración con sesiones cortas, fáciles y separadas por descanso. En carrera puede alternar andar y trotar; en piscina o gimnasio prioriza la técnica. Sin pruebas máximas ni mínimos de intensidad. Revisa esfuerzo, molestias y recuperación antes de progresar.
+- **Training consistently:** start from what they already tolerate, including what the athlete reports, then progress according to the phase and their recovery.
+- **Returning after a break:** check what caused the break, any current limitations, and what they have tolerated since. With no recent workouts, start with a short, easy trial. Check the response that day and the next before increasing. Do not jump straight back to their previous volume.
+- **New or tolerance unknown:** use the first week to calibrate with short, easy sessions separated by rest. Running can alternate walking and jogging; in the pool or gym, prioritize technique. No maximal tests or minimum intensity targets. Check effort, symptoms, and recovery before progressing.
 
-Para bici, natación o fuerza usa su referencia específica. Estas orientaciones son para **corredores con continuidad**:
+For cycling, swimming, or strength, use its dedicated reference. These guidelines are for **runners training consistently**:
 
-| Campo | Por defecto |
+| Area | Default |
 |---|---|
-| Sesiones duras | Con 3 días de carrera, una; con 4 o más, 1–2 según tolerancia. La tirada con calidad cuenta dentro del total (`sessions.md` §9) |
-| Descanso | 1 día completo, o 2 si corre 3–4 días |
-| Descarga | Cada 3–5 semanas, según respuesta |
-| Distribución | ~80 % fácil, ~20 % calidad |
-| Estilo | Exigente y directo |
-| Ritmos de referencia | Marca reciente comparable o RPE y prueba del habla. Test opcional solo con base suficiente y buena recuperación |
+| Hard workouts | One when running 3 days; 1–2 on 4 or more days, depending on tolerance. A long run with quality work counts toward the total (`sessions.md` §9) |
+| Rest | 1 full day, or 2 when running 3–4 days |
+| Deload | Every 3–5 weeks, depending on response |
+| Distribution | ~80% easy, ~20% quality |
+| Style | Demanding and direct |
+| Benchmark paces | A comparable recent result, or RPE and the talk test. Testing is optional and only for athletes with an adequate base and good recovery |
