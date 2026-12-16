@@ -1,8 +1,10 @@
-# Natación como Cross-Training
+# Natación
 
-Natación como apoyo para el corredor. Es la modalidad de cross-training **menos específica** para correr (postura horizontal, cadena cinética distinta, propulsión por brazos), pero tiene nichos muy concretos donde es la mejor herramienta.
+Natación con dos usos: **apoyo al corredor** (§1–7) o **deporte propio** para quien nada por su cuenta, en piscina o aguas abiertas (§8). Las métricas (§5) sirven para los dos.
 
-> **Principio rector**: la natación **no construye fitness de carrera** — construye fitness cardiovascular y específico de natación. Para un corredor, vale como **herramienta de recuperación/lesión** o **alternativa cuando no se puede correr**, no como vía de mejora del rendimiento en carrera.
+**Contenido:** 1. Cuándo usarla (corredor) · 2. Cuándo no · 3. Limitaciones para el corredor · 4. Sesiones tipo · 5. Métricas y zonas · 6. Programación en un plan de running · 7. Reglas · 8. Natación como deporte propio
+
+> **Principio rector (corredor)**: es el cross-training **menos específico** para correr (postura horizontal, cadena cinética distinta, propulsión por brazos). **No construye forma de carrera**: vale como herramienta de recuperación o lesión, o como alternativa cuando no se puede correr.
 
 ---
 
@@ -138,3 +140,57 @@ La natación en piscina caliente (>28°C) se ha estudiado como protocolo pasivo 
 4. **Pull buoy + paddles** se evita en corredor amateur — añade estímulo de fuerza específico de nado que no tiene utilidad para correr y aumenta riesgo de hombro.
 5. **Hidratación**: nadar deshidrata más de lo que parece (no hay sudor visible). Beber en sesiones >40min.
 6. **Nadar con piscina cerrada** vs aguas abiertas: la segunda añade variable de orientación, oleaje, traje de neopreno — irrelevante para un corredor que nada como cross-training, salvo que sea triatleta.
+
+---
+
+## 8. Natación como deporte propio
+
+Para quien nada por su cuenta: piscina, máster, aguas abiertas, travesías o la natación del triatlón. Aquí sí se busca rendimiento en el agua, y las reglas de §7 pensadas para el corredor (sin palas, sin pull buoy) se relajan.
+
+### La técnica manda
+
+En natación la técnica explica más rendimiento que la forma física. Cada sesión lleva un bloque técnico, y si el estilo es pobre conviene una clase o un vídeo grabado desde fuera del agua.
+- Ejercicios útiles: crol a un brazo, *catch-up*, 6 patadas y 1 brazada, *sculling*, puño cerrado.
+- Respiración bilateral (cada 3) como base, aunque se compita respirando a un lado.
+
+### Referencia de intensidad: CSS
+
+Con el CSS de §5 en ritmo por 100 m:
+
+| Intensidad | Ritmo /100 m | Uso |
+|---|---|---|
+| Aeróbico | CSS + 8–15 s | Base, series largas |
+| Umbral | CSS ± 2 s | Serie principal de calidad |
+| Rápido | CSS − 3–6 s | VO2max, series cortas |
+| Sprint | A tope | 25–50 m con recuperación completa |
+
+Recalcular el CSS cada 6–8 semanas.
+
+### Estructura de sesión y semana
+
+- Sesión: calentamiento (300–600 m) · técnica (200–400 m) · serie principal · vuelta a la calma (200 m). Total habitual de 2.000 a 3.500 m.
+- Frecuencia antes que volumen: 3 sesiones de 2.500 m mejoran más que 1 de 6.000 m.
+
+| Sesiones | Estructura |
+|---|---|
+| **2** | Técnica + aeróbico · CSS |
+| **3** | + continua larga o aguas abiertas |
+| **4** | + velocidad (series cortas, sprints) |
+
+### Escalera de la serie CSS
+
+8 × 100 r15" → 10 × 100 r15" → 6 × 200 r20" → 4 × 300 r30" → 3 × 400 r30". Cuando sale toda a ritmo CSS con buena técnica, se sube de peldaño o se baja el CSS 1–2 s.
+
+### Aguas abiertas
+
+- Orientación: levantar la vista cada 6–9 brazadas; practicarlo también en piscina.
+- Nadar series sin tocar la pared (giros sin voltereta) para acostumbrarse a nadar continuo.
+- Neopreno: probarlo antes de la travesía; cambia la flotación y cansa los hombros.
+- Frío: entrar poco a poco; con agua por debajo de 16 °C, tiempos cortos hasta aclimatarse.
+- Nunca nadar solo en aguas abiertas; boya de seguridad siempre.
+
+### Hombro
+
+- Palas y pull buoy son útiles, pero en dosis moderadas y con técnica correcta.
+- Fuerza de manguito rotador y escápula 2 veces por semana: remo, rotaciones externas con goma, face pull.
+- Molestia de hombro al nadar → reducir volumen y palas, revisar técnica; si persiste, profesional.
