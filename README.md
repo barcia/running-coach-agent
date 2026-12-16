@@ -17,7 +17,7 @@ The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`r
 | Integration | What it provides | Without it |
 |---|---|---|
 | Activity and health connectors (e.g. Garmin, Strava, Apple Health) | Activities, splits, heart rate, zones, HRV, or sleep, depending on the connected source | The athlete provides the relevant data |
-| The host's persistent memory | Athlete profile, goals, current block, and training insights | The coach provides an updated profile for the athlete to keep and reuse |
+| The host's persistent memory | The **Athlete** profile, including goals, the current block, and training insights | The coach provides an updated profile for the athlete to keep and reuse |
 
 The coach reads the relevant data from whatever sources the host makes available and shares the detailed seven-day plan in the conversation. The [Garmin connector reference](references/conector-garmin.md) applies only when querying a Garmin connector.
 
