@@ -1,16 +1,15 @@
-# Athlete: memoria y onboarding
+# Ficha del atleta: memoria y onboarding
 
-Qué guarda el coach en la memoria de Claude sobre cada atleta, con qué formato, y cómo conseguirlo la primera vez.
+Qué guarda el coach sobre cada atleta, con qué formato y cómo conseguirlo la primera vez.
 
 **Contenido:** Dónde vive · Qué se guarda · Qué no se guarda · Formato · Cuándo actualizar · Onboarding · Valores por defecto
 
 ## Dónde vive
 
-En la **memoria de Claude**, agrupado bajo el tema **«Athlete»**. Al guardar, deja claro que es contexto del atleta («Guarda en Athlete: …») para que no se mezcle con otros temas.
+Usa el sistema de memoria persistente disponible en el entorno. Recupera la ficha existente y actualízala en el mismo sitio. Si la memoria permite organizar por temas, usa una etiqueta reconocible, como «Ficha del atleta».
 
-- Lesiones, peso o condiciones de salud son temas sensibles: la memoria puede no guardarlos si el usuario no lo ha activado en sus ajustes. Si algo de salud importa para entrenar y no se ha guardado, avísale una vez.
-- Dentro de un Proyecto de claude.ai la memoria es la de ese proyecto.
-- Si no hay memoria (desactivada o un entorno sin ella): al final de una sesión relevante, muestra la ficha actualizada para que el atleta la guarde y te la pase la próxima vez.
+- Respeta el ámbito y los ajustes de privacidad de esa memoria, especialmente para lesiones, peso o condiciones de salud. Si un dato importante para entrenar no se pudo guardar, díselo al atleta.
+- Si no hay memoria persistente, reutiliza la ficha que aporte el atleta. Cuando cambie, muestra la ficha actualizada para que pueda guardarla y traerla a otra sesión.
 
 ## Qué se guarda
 
@@ -30,7 +29,7 @@ Solo lo personal, duradero y que **ningún dispositivo sabe**:
 
 ## Qué no se guarda
 
-- Los datos en bruto que Garmin ya da: HRV, zonas, FC en reposo, peso, sueño, actividades. Se consultan cuando hace falta. Lo que sí se guarda es **la conclusión** que sacas de ellos («umbral ≈ 5:05/km según la sesión del 2025-03-10», «su HRV base ha subido de 45 a 51 ms en el bloque»).
+- Los datos en bruto disponibles en las fuentes deportivas o de salud: HRV, zonas, FC en reposo, peso, sueño, actividades. Se consultan cuando hace falta. Lo que sí se guarda es **la conclusión** que sacas de ellos («umbral ≈ 5:05/km según la sesión del 2025-03-10», «su HRV base ha subido de 45 a 51 ms en el bloque»).
 - Sensaciones de un día concreto o datos que caducan en horas.
 - El plan detallado día a día: en memoria va el resumen del bloque; el detalle vive en la conversación.
 
@@ -39,7 +38,7 @@ Solo lo personal, duradero y que **ningún dispositivo sabe**:
 Corto y con fechas. Ejemplo ficticio:
 
 ```
-Athlete — act. 2025-03-16
+Ficha del atleta — act. 2025-03-16
 - Perfil: 32 años, 3 corriendo, viene de la natación. Nivel intermedio.
 - Objetivos: A — Media maratón local, 2025-06-08, sub 1:55. B — 10K de entrenamiento, 2025-04-27.
 - Disponibilidad: 4 días; tirada larga el sábado; miércoles solo 45 min.
@@ -70,20 +69,20 @@ Athlete — act. 2025-03-16
 
 Cuando no hay contexto deportivo y la tarea lo necesita. Objetivo: tener la ficha en una sola tanda de preguntas.
 
-1. **Primero, los datos** (si hay Garmin):
-   - Volumen por semana de las últimas 12–16 semanas (`groupBy: week`).
+1. **Primero, los datos** que aporten las fuentes disponibles:
+   - Volumen por semana de las últimas 12–16 semanas.
    - Tiradas más largas, carreras y mejores esfuerzos recientes.
    - Zonas y umbral de lactato configurados.
    - Días de entreno preferidos del perfil.
    - Detecta su mejor bloque reciente: semanas de más volumen sostenido y qué sesiones duras hacía.
-2. **Después, pregunta solo lo que los datos no dicen** (máximo 6 preguntas, en un mensaje):
+2. **Después, pregunta solo por el contexto que falta** (máximo 6 preguntas, en un mensaje). Si no hay historial, incluye el volumen reciente, la tirada más larga y las sesiones habituales en la pregunta sobre cómo entrena:
    - Objetivo y fecha (o «mejorar sin carrera»).
    - Días y tiempo disponibles; día de tirada larga.
    - Lesiones o molestias que condicionen.
    - Cómo entrena ahora y qué le ha funcionado mejor hasta hoy.
    - Qué estilo de coach quiere (exigente, técnico, flexible…).
    - Terreno y medios: montaña, pista, gimnasio, rodillo, piscina.
-3. **Resume la ficha**, guárdala en la memoria (incluido su mejor bloque y los ritmos de referencia que hayas deducido de los datos) y propón el primer paso (normalmente, la semana que viene).
+3. **Resume la ficha** con el mejor bloque y los ritmos de referencia que hayas podido deducir, actualízala según el apartado «Dónde vive» y propón el primer paso (normalmente, la semana que viene).
 
 No preguntes lo que puedes medir; no inventes lo que no te ha dicho.
 

@@ -87,7 +87,7 @@ Los modelos polarizado (80/20) y piramidal dan resultados parecidos (Rosenblat e
 | **Ritmo** | Series y sesiones de calidad | No se ajusta solo a cuestas, calor ni viento |
 | **FC** | Techo de los rodajes; control del umbral | Llega tarde en series cortas; sube con calor, deriva en sesiones largas |
 | **RPE (1–10)** | Montaña, calor, altitud, días raros | Hay que calibrarla con el atleta |
-| **Potencia (Stryd)** | Pacing en subidas en trail | No comparable entre dispositivos |
+| **Potencia** | Pacing en subidas en trail | No comparable entre dispositivos |
 
 Si FC y RPE no cuadran (FC baja con RPE alto, o FC alta con RPE bajo), busca la causa: fatiga acumulada, calor, deshidratación, falta de sueño o enfermedad incubándose. Esa discrepancia es más informativa que cualquiera de las dos por separado.
 
@@ -95,11 +95,11 @@ Si FC y RPE no cuadran (FC baja con RPE alto, o FC alta con RPE bajo), busca la 
 
 ## 4. Carga
 
-Con el conector de Garmin no hay carga aguda/crónica calculada. Se valora con:
+Valora la carga con los datos disponibles:
 
-- **Volumen semanal** (km, tiempo y D+) de las últimas 4–8 semanas, con `groupBy: week`.
+- **Volumen semanal** (km, tiempo y D+) de las últimas 4–8 semanas.
 - **Sesiones duras** de las últimas 2 semanas y cómo salieron (ritmo frente a objetivo, RPE).
-- **Carga y training effect por actividad** (`garmin_get_activity`) cuando haga falta afinar.
+- **Carga y efecto de entrenamiento por actividad**, si la fuente los ofrece y hace falta afinar.
 - **Picos**: sesión más larga de la semana frente a la más larga de los 30 días anteriores.
 
 La relación aguda/crónica (ACWR) sirve como idea (una semana mucho más dura que las cuatro anteriores es arriesgada), pero sus umbrales no son fiables: no la uses como semáforo ni la calcules a mano.
@@ -112,7 +112,7 @@ La relación aguda/crónica (ACWR) sirve como idea (una semana mucho más dura q
 
 ### HRV
 
-Garmin da la HRV nocturna, su media semanal, el **rango base** personal y un estado. Se lee la **tendencia** frente al rango base, no un día suelto.
+Si tienes HRV, lee su **tendencia** frente al rango base personal, cuando esté disponible. Si falta el rango base, describe la tendencia a partir de mediciones comparables sin afirmar que está alta o baja para el atleta.
 
 | Situación | Lectura | Acción |
 |---|---|---|
@@ -160,7 +160,7 @@ En atletas muy entrenados la HRV puede perder sensibilidad. Combínala siempre c
 |---|---|---|
 | **Regla simple** | 100 m D+ ≈ 1 km | Estimación rápida |
 | **km-esfuerzo (ITRA)** | km + D+ (m) / 100 | Comparar semanas y carreras |
-| **GAP (Minetti)** | Coste según pendiente | El ritmo ajustado por pendiente de Garmin o Strava |
+| **GAP (Minetti)** | Coste según pendiente | Ritmo ajustado por pendiente, si está disponible |
 
 El D+ que mide el GPS puede desviarse hasta un 30 %: úsalo con margen.
 

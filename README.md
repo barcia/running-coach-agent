@@ -16,14 +16,14 @@ The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`r
 
 | Integration | What it provides | Without it |
 |---|---|---|
-| Read-only Garmin connector | Activities, splits, heart rate, zones, HRV, and sleep, as available from the connector | The athlete provides the relevant data |
-| Claude memory | Athlete profile, goals, current block, and training insights under the **Athlete** topic | The coach provides an updated profile for the athlete to keep and reuse |
+| Activity and health connectors (e.g. Garmin, Strava, Apple Health) | Activities, splits, heart rate, zones, HRV, or sleep, depending on the connected source | The athlete provides the relevant data |
+| The host's persistent memory | Athlete profile, goals, current block, and training insights | The coach provides an updated profile for the athlete to keep and reuse |
 
-Garmin is used to review completed activities and recovery data. Version 3.1 does not schedule workouts in Garmin. The coach shares the detailed seven-day plan in the conversation.
+The coach reads the relevant data from whatever sources the host makes available and shares the detailed seven-day plan in the conversation. The [Garmin connector reference](references/conector-garmin.md) applies only when querying a Garmin connector.
 
 ## Upgrading from 2.0
 
-Version 3.1 no longer requires [Coach Memory MCP](https://github.com/barcia/running-coach-memory-mcp) or uses the local `ATHLETE.md` as its athlete profile. To carry over an existing profile, share the goals, constraints, current block, and useful insights you want to keep. See [athlete memory and onboarding](references/athlete.md) for what to include. Existing profiles and plans are not imported automatically.
+Since version 3.1, the skill has used a persistent athlete profile without requiring [Coach Memory MCP](https://github.com/barcia/running-coach-memory-mcp) or a local `ATHLETE.md`. To carry over an existing profile, share the goals, constraints, current block, and useful insights you want to keep. See [athlete memory and onboarding](references/athlete.md) for what to include. Existing profiles and plans are not imported automatically.
 
 If you rely on Coach Memory MCP, the old Garmin workout scheduling, or the iCal export workflow, you can still install [v2.0.0](https://github.com/barcia/running-coach-skill/tree/v2.0.0).
 

@@ -93,7 +93,7 @@ Trabajo de umbral sin impacto. Útil en lesión.
 
 - **CSS (Critical Swim Speed)**: equivalente al umbral en carrera. Test típico: 400m a tope + 200m a tope, fórmula: CSS = (400 - 200) / (T400 - T200). Útil para zonificar si el atleta entrena natación con cierta seriedad.
 - **T1500** o **T1000**: tiempo en distancia objetivo. Más sencillo de medir.
-- **FC en agua**: complicada de medir bien (relojes pierden señal, banda no funciona en agua salada). Si se quiere zonar por FC, usar relojes con HR óptico válido en agua (Garmin Swim/Forerunner) y aceptar margen de error.
+- **FC en agua**: complicada de medir bien (relojes pierden señal, banda no funciona en agua salada). Si se quiere zonar por FC, usar un reloj con sensor óptico apto para natación y aceptar margen de error.
 - **RPE** es perfectamente válido para un corredor que nada como cross-training, sin obsesionarse con métricas.
 
 ---
