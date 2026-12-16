@@ -1,216 +1,216 @@
-# Fuerza y core
+# Strength and core
 
-Fuerza en gimnasio o en casa, con dos usos: **apoyo al corredor** (§1–8) o **objetivo propio** para quien quiere ganar fuerza, músculo o salud por sí misma (§9). Los ejercicios (§3) sirven para los dos.
+Train at the gym or at home, either **to support running** (§§1–8) or **as a goal in its own right** for strength, muscle growth, or health (§9). The exercises (§3) apply to both.
 
-**Contenido:** 1. Por qué un corredor entrena fuerza · 2. Frecuencia por fase · 3. Ejercicios clave · 4. Bloques tipo · 5. Interferencia con running · 6. Reglas · 7. Casos especiales · 8. Específico de trail · 9. Fuerza como objetivo propio
+**Contents:** 1. Why runners strength train · 2. Frequency by phase · 3. Key exercises · 4. Sample workouts · 5. Interference with running · 6. Rules · 7. Special cases · 8. Trail-specific work · 9. Strength as a goal in its own right
 
-> **Principio rector (corredor)**: la fuerza para correr no busca hipertrofia ni 1RMs altos como objetivo en sí. Busca **mejorar la economía de carrera**, **prevenir lesiones** y **mantener la calidad neuromuscular** especialmente en bloques de alto volumen.
-
----
-
-## 1. Por qué un corredor entrena fuerza
-
-Un programa progresivo de fuerza puede mejorar la economía de carrera y la tolerancia a las cargas. El efecto sobre las lesiones varía según el atleta, el programa y la adherencia. Antes de introducir cargas pesadas, comprueba la técnica y la recuperación entre sesiones (§5–7).
+> **Guiding principle for runners:** Strength work for running is not about hypertrophy or a high one-rep max for its own sake. The aims are to **improve running economy**, **prevent injury**, and **preserve neuromuscular performance**, especially during high-volume blocks.
 
 ---
 
-## 2. Volumen y frecuencia por fase
+## 1. Why runners strength train
 
-| Fase del plan running | Frecuencia | Foco | Volumen relativo |
-|----------------------|------------|------|------------------|
-| **Base** | 2-3x/semana | Desarrollar fuerza con buena técnica. | Alto (45–60 min por sesión) |
-| **Específico** | 1-2x/semana | Mantener. Reducir volumen, mantener intensidad. Más trabajo de potencia. | Medio (25–45 min por sesión) |
-| **Taper** | 1x/semana | Mantenimiento neural. Sin DOMS. | Bajo (1 sesión corta de 20-30min, sin fallo) |
-| **Recuperación post-carrera** | 0-1x/semana | Movilidad y core suave. Cero pesado. | Mínimo |
-| **Lesión / no puede correr** | Según tolerancia y restricciones | Adaptar patrones y cargas a la lesión. | No compensar automáticamente el volumen de carrera |
-
-> **Regla rápida**: si una semana tiene 2 sesiones de calidad de carrera, máximo 2 de fuerza. Si tiene 1, puede haber 2-3 de fuerza. Suma = "días duros del sistema nervioso central".
+A progressive strength program can improve running economy and load tolerance. The effect on injury varies with the athlete, program, and adherence. Check technique and recovery between sessions before introducing heavy loads (§§5–7).
 
 ---
 
-## 3. Ejercicios clave por grupo
+## 2. Volume and frequency by phase
 
-No hay que hacer todo en cada sesión. Construir un programa de 2 sesiones rotando los patrones.
-
-### Cadena posterior (la prioridad para el corredor)
-
-| Ejercicio | Por qué | Series×Reps típicas |
-|-----------|---------|---------------------|
-| **Peso muerto rumano** | Isquios + glúteos. Patrón de bisagra de cadera. | 3×6-8 |
-| **Hip thrust con barra** | Glúteo máximo aislado. Crítico para la propulsión. | 3×8-10 |
-| **Sentadilla búlgara** | Unilateral. Glúteo medio + cuádriceps. Corrige asimetrías. | 3×8/pierna |
-| **Curl nórdico** | Excéntrico de isquios. Reduce roturas de isquio. | 3×5-6 |
-| **Step-up con carga** | Patrón de subida específico. | 3×8/pierna |
-
-### Cuádriceps y rodilla
-
-| Ejercicio | Por qué | Series×Reps típicas |
-|-----------|---------|---------------------|
-| **Sentadilla trasera o frontal** | Patrón fundamental. Fuerza máxima. | 3-5×3-6 |
-| **Zancadas con mancuernas** | Estabilidad + fuerza unilateral. | 3×8/pierna |
-| **Sentadilla excéntrica lenta** | Tendinopatía rotuliana, prevención. | 3×6 con bajada 3-4s |
-
-### Estabilizadores tobillo/cadera
-
-Críticos para corredores, especialmente trail. No requieren carga grande pero sí consistencia.
-
-| Ejercicio | Por qué | Frecuencia |
-|-----------|---------|-----------|
-| **Calf raises (gemelos)** | Soleo + gemelos. Tendón de Aquiles. | 3-4×/semana, 3×15-20 |
-| **Clamshells / abducción cadera** | Glúteo medio. Estabilidad pélvica. | 2-3×/semana, 3×12-15 |
-| **Single-leg balance** | Propiocepción. Crítico para trail. | A diario, 30-60s/pierna |
-| **Tibial anterior raises** | Compartimento anterior. Previene shin splints. | 2-3×/semana |
-
-### Core funcional
-
-El core no es "abdominales" — es estabilidad anti-rotación, anti-extensión, anti-flexión lateral. Hacer al final de la sesión o como bloque dedicado.
-
-| Ejercicio | Patrón | Series típicas |
-|-----------|--------|----------------|
-| **Plancha frontal** | Anti-extensión | 3×30-60s |
-| **Plancha lateral** | Anti-flexión lateral | 3×30-45s/lado |
-| **Pallof press** | Anti-rotación | 3×10/lado |
-| **Dead bug** | Disociación brazos-piernas con core estable | 3×10/lado |
-| **Bird dog** | Cadena posterior + estabilidad | 3×10/lado |
-
----
-
-## 4. Bloques tipo
-
-### Sesión de 45-60min — fuerza base (corredor 2x/semana)
-
-```
-Calentamiento dinámico (5-8 min)
-A1) Sentadilla trasera         4×5 @ ~80%       3 min descanso
-A2) Pull-up o remo             4×6-8           3 min descanso
-B1) Peso muerto rumano         3×8             2 min
-B2) Press de banca o flexiones 3×8-10          2 min
-C1) Hip thrust                 3×10            90s
-C2) Plancha lateral            3×40s/lado      60s
-D)  Calf raises bilateral      3×15            60s
-```
-
-### Sesión corta de 25-30min — mantenimiento en fase específica
-
-```
-A1) Sentadilla goblet          3×6             2 min
-A2) Peso muerto rumano         3×6             2 min
-B)  Sentadilla búlgara         3×8/pierna      90s
-C)  Plancha frontal + lateral  2 rondas        45s
-D)  Calf raises                3×15
-```
-
-### Pliometría / potencia (final de fase base, fase específica)
-
-Carga baja pero alta velocidad. No hacer si fatigado.
-
-```
-- Saltos al cajón               5×3
-- Saltos a una pierna           4×4/pierna (lateral y frontal)
-- Multisaltos sobre el sitio    3×10
-- Skip alto                     3×20m
-- Cuestas cortas explosivas     6×30m al 90%, recuperación completa
-```
-
----
-
-## 5. Interferencia con running
-
-El "concurrent training" tiene un efecto de interferencia documentado: si fuerza y resistencia se entrenan **muy juntas en el tiempo**, la adaptación de fuerza se atenúa. La adaptación aeróbica es más robusta y se ve menos afectada.
-
-**Reglas prácticas:**
-
-- Si correr es la prioridad y tolera dobles sesiones, agrupa la fuerza pesada tras la calidad con al menos 6 h de separación para conservar días fáciles.
-- Si no puede separarlas o la fatiga altera la técnica, usa otro día que deje margen de recuperación. Si no cabe, reduce o suprime la fuerza pesada.
-- **No hacer fuerza pesada en piernas el día anterior a una tirada larga** o sesión clave. Sí torso o core.
-- **Evitar inmersión en agua fría inmediatamente post-fuerza** (atenúa la adaptación, ver `methodology.md` §5). Sí está bien post-carrera.
-- En descarga, ajusta también el volumen de fuerza a la fatiga. No compenses el kilometraje reducido con más carga de piernas.
-
-### Estructura semanal modelo (atleta intermedio, 5 días/semana de carrera)
-
-```
-Lun:  Descanso o yoga/movilidad
-Mar:  Calidad por la mañana (series)     + Fuerza pesada al menos 6 h después
-Mié:  Rodaje suave Z2                    + Core
-Jue:  Calidad por la mañana (umbral)     + Fuerza al menos 6 h después si recuperó
-Vie:  Descanso
-Sáb:  Tirada larga fácil
-Dom:  Rodaje recovery
-```
-
----
-
-## 6. Reglas para integrar fuerza con running
-
-1. **Primero correr bien, luego añadir fuerza.** Si el atleta está saturado de carga aeróbica o lesionado por exceso, no es momento de subir la fuerza. La fuerza apoya, no rescata.
-2. **Constancia > intensidad puntual.** 2 sesiones/semana durante 6 meses bate a 4 sesiones/semana durante 6 semanas.
-3. **Movimientos compuestos primero.** Sentadilla, peso muerto, hip thrust, zancadas. Aislamientos al final si queda tiempo.
-4. **Cargar de verdad.** 3-6 reps al 80-90% de 1RM moviendo la barra rápido (intención de velocidad). Esto es lo que mejora la economía. Las series de 15+ reps con poco peso son resistencia muscular local — útil pero secundario.
-5. **Excéntricos para tendinopatías y prevención.** Curl nórdico (isquios), bajadas de gemelo (Aquiles), sentadilla excéntrica lenta (rotuliana).
-6. **Reset progresivo.** Si vuelve tras parón: 2-3 semanas a baja carga (50-60% 1RM, 8-12 reps) antes de empujar al rango de fuerza máxima.
-7. **Test cada 8-12 semanas**, no sesión a sesión. Sentadilla 3RM, peso muerto 5RM, single-leg hop test. Sin obsesionarse con PRs.
-
----
-
-## 7. Casos especiales
-
-- **Atleta novato en gimnasio**: empezar 1-2x/semana con énfasis en patrón motor. Sentadilla goblet, peso muerto rumano con mancuernas, plancha. 4-6 semanas hasta cargar barra olímpica.
-- **Vuelta de lesión**: empezar siempre por el lado sano y por estabilidad/propiocepción antes que carga. Validar simetría con single-leg hop test antes de volver a series.
-- **Bloque de altísimo volumen de carrera (ej: pre-ultra)**: reducir fuerza a 1x/semana de 30min, foco core + tobillo + glúteo medio. Mantener el patrón sin acumular DOMS.
-- **Sin material en casa**: peso corporal puede sostener fase base de un principiante. Sentadilla búlgara con mochila pesada, hip thrust al borde del sofá, calf raises a una pierna, planchas. Limita el techo de fuerza máxima — para un corredor recreativo es suficiente; para un competidor, en algún momento necesita gimnasio.
-
----
-
-## 8. Específico de trail
-
-Lo que el corredor de montaña añade a lo anterior, sobre todo en la fase específica:
-
-| Tipo | Ejercicios | Frecuencia | Para qué |
-|------|-----------|------------|----------|
-| **Excéntrico** | Bajadas de escalón lentas, sentadilla excéntrica, curl nórdico | 1-2x/sem | Preparar cuádriceps e isquios para bajadas largas |
-| **Pliometría reactiva** | Saltos a una pierna, saltos laterales, multisaltos | 1-2x/sem | Rigidez de tobillo y reactividad en terreno irregular |
-| **Propiocepción** | Equilibrio a una pierna en superficie inestable, ojos cerrados | A diario, 5 min | Tobillo en terreno técnico |
-| **Subidas con carga** | Step-up alto con mochila, andar rápido en cinta inclinada | 1x/sem | Subidas largas andando |
-
-Las bajadas reales en montaña son el mejor excéntrico: en la fase específica, una salida por semana con bajadas largas sustituye parte del excéntrico de gimnasio.
-
----
-
-## 9. Fuerza como objetivo propio
-
-Para quien quiere entrenar fuerza por sí misma: ganar fuerza, ganar músculo o salud a largo plazo, corra o no.
-
-Al empezar o retomar, calibra con pocas series, técnica estable y varias repeticiones en reserva. No exijas conocer el 1RM. Los rangos y tests siguientes son para quien ya tolera el trabajo regular.
-
-### Principios
-
-- **Sobrecarga progresiva**: más carga, más repeticiones o más series con el tiempo.
-- **Regular el esfuerzo con RIR** (repeticiones en reserva): la mayoría de series a RIR 1–3, sin ir al fallo de forma sistemática.
-- **Según el objetivo**:
-
-| Objetivo | Reps | Series por grupo y semana | Descanso |
+| Running phase | Frequency | Focus | Relative volume |
 |---|---|---|---|
-| Fuerza máxima | 1–6 al 80–90 % | 6–10 en los básicos | 2–4' |
-| Hipertrofia | 6–15 | 10–20 | 1–3' |
-| Salud general | 6–15 | 6–10 | 1–2' |
+| **Base** | 2–3 times/week | Build strength with good technique. | High (45–60 min per session) |
+| **Specific** | 1–2 times/week | Maintain strength. Reduce volume, maintain intensity. More power work. | Moderate (25–45 min per session) |
+| **Taper** | Once/week | Maintain neural adaptations. Avoid DOMS. | Low (one short session of 20–30 min, no sets to failure) |
+| **Post-race recovery** | 0–1 times/week | Mobility and light core work. Nothing heavy. | Minimal |
+| **Injured / cannot run** | Based on tolerance and restrictions | Adapt movement patterns and loads to the injury. | Do not automatically make up for lost running volume |
 
-- Cada grupo muscular, al menos 2 veces por semana.
+> **Rule of thumb:** With 2 quality running workouts in a week, do at most 2 strength workouts. With 1, there may be room for 2–3 strength workouts. Count both toward “hard days for the central nervous system”.
 
-### Organización
+---
 
-| Días | División |
+## 3. Key exercises by muscle group
+
+Do not try to do everything every session. Build a two-session program that rotates movement patterns.
+
+### Posterior chain (the priority for runners)
+
+| Exercise | Why | Typical sets × reps |
+|---|---|---|
+| **Romanian deadlift** | Hamstrings and glutes. Hip hinge. | 3 × 6–8 |
+| **Barbell hip thrust** | Isolates the gluteus maximus, crucial for propulsion. | 3 × 8–10 |
+| **Bulgarian split squat** | Unilateral work for gluteus medius and quads. Addresses asymmetries. | 3 × 8/leg |
+| **Nordic hamstring curl** | Eccentric hamstring work. Reduces hamstring tears. | 3 × 5–6 |
+| **Weighted step-up** | Movement pattern specific to uphill running. | 3 × 8/leg |
+
+### Quadriceps and knees
+
+| Exercise | Why | Typical sets × reps |
+|---|---|---|
+| **Back or front squat** | Fundamental movement pattern. Maximal strength. | 3–5 × 3–6 |
+| **Dumbbell lunge** | Stability and unilateral strength. | 3 × 8/leg |
+| **Slow eccentric squat** | Patellar tendinopathy and prevention. | 3 × 6 with a 3–4 s descent |
+
+### Ankle and hip stabilizers
+
+Crucial for runners, especially on trails. These exercises do not need much load, but they do require consistency.
+
+| Exercise | Why | Frequency |
+|---|---|---|
+| **Calf raises** | Soleus and gastrocnemius. Achilles tendon. | 3–4 times/week, 3 × 15–20 |
+| **Clamshells / hip abduction** | Gluteus medius. Pelvic stability. | 2–3 times/week, 3 × 12–15 |
+| **Single-leg balance** | Proprioception. Crucial for trails. | Daily, 30–60 s/leg |
+| **Tibialis anterior raises** | Anterior compartment. Helps prevent shin splints. | 2–3 times/week |
+
+### Functional core
+
+Core training is about resisting rotation, extension, and lateral flexion. Do it at the end of a workout or as a separate block.
+
+| Exercise | Pattern | Typical sets |
+|---|---|---|
+| **Front plank** | Anti-extension | 3 × 30–60 s |
+| **Side plank** | Anti-lateral flexion | 3 × 30–45 s/side |
+| **Pallof press** | Anti-rotation | 3 × 10/side |
+| **Dead bug** | Move arms and legs independently while keeping the core stable | 3 × 10/side |
+| **Bird dog** | Posterior chain and stability | 3 × 10/side |
+
+---
+
+## 4. Sample workouts
+
+### 45–60 min workout — base strength (runner, twice a week)
+
+```
+Dynamic warm-up (5–8 min)
+A1) Back squat             4 × 5 at ~80%    3 min rest
+A2) Pull-up or row         4 × 6–8          3 min rest
+B1) Romanian deadlift      3 × 8            2 min
+B2) Bench press or push-up 3 × 8–10         2 min
+C1) Hip thrust             3 × 10           90 s
+C2) Side plank             3 × 40 s/side    60 s
+D)  Double-leg calf raises 3 × 15           60 s
+```
+
+### Short 25–30 min workout — maintenance in the specific phase
+
+```
+A1) Goblet squat             3 × 6        2 min
+A2) Romanian deadlift        3 × 6        2 min
+B)  Bulgarian split squat    3 × 8/leg    90 s
+C)  Front plank + side plank 2 rounds    45 s
+D)  Calf raises              3 × 15
+```
+
+### Plyometrics / power (late base or specific phase)
+
+Low load, high speed. Do not do these while fatigued.
+
+```
+- Box jumps             5 × 3
+- Single-leg jumps      4 × 4/leg (sideways and forward)
+- Jumps in place        3 × 10
+- High-knee skips       3 × 20 m
+- Short hill sprints    6 × 30 m at 90%, full recovery
+```
+
+---
+
+## 5. Interference with running
+
+Concurrent training has a documented interference effect: when strength and endurance sessions are **very close together**, strength adaptations are blunted. Aerobic adaptations are more robust and less affected.
+
+**Practical rules:**
+
+- If running is the priority and the athlete tolerates two-a-days, put heavy lifting after a quality run with at least 6 h between them to preserve easy days.
+- If they cannot space them out or fatigue affects technique, use another day that leaves room for recovery. If that does not fit, reduce or skip the heavy strength work.
+- **Avoid heavy leg work the day before a long run** or key workout. Upper-body or core work is fine.
+- **Avoid cold-water immersion immediately after lifting** (it blunts adaptation; see `methodology.md` §5). It is fine after a run.
+- During a deload, adjust strength volume for fatigue as well. Do not make up for reduced mileage by loading the legs more.
+
+### Sample week (intermediate athlete, 5 running days/week)
+
+```
+Mon: Rest or yoga/mobility
+Tue: Morning quality run (intervals) + heavy strength at least 6 h later
+Wed: Easy Z2 run + core
+Thu: Morning quality run (threshold) + strength at least 6 h later if recovered
+Fri: Rest
+Sat: Easy long run
+Sun: Recovery run
+```
+
+---
+
+## 6. Rules for combining strength and running
+
+1. **Get the running right first, then add strength.** If the athlete is overloaded with aerobic work or has an overuse injury, this is not the time to increase strength work. It supports the running plan; it cannot salvage it.
+2. **Consistency beats sporadic intensity.** Two sessions a week for six months beats four sessions a week for six weeks.
+3. **Compound movements first.** Squats, deadlifts, hip thrusts, lunges. Leave isolation exercises until the end if there is time.
+4. **Lift heavy enough.** Do 3–6 reps at 80–90% of 1RM, moving the bar with intent to accelerate. This is what improves running economy. Sets of 15+ reps with light weight train local muscular endurance—useful, but secondary.
+5. **Eccentrics for tendinopathy and prevention.** Nordic curls (hamstrings), heel drops (Achilles), slow eccentric squats (patellar tendon).
+6. **Ramp back up after a break.** Spend 2–3 weeks at low load (50–60% of 1RM, 8–12 reps) before pushing into the maximal-strength range.
+7. **Test every 8–12 weeks**, not every session. Squat 3RM, deadlift 5RM, single-leg hop test. Do not obsess over PRs.
+
+---
+
+## 7. Special cases
+
+- **New to the gym:** start 1–2 times per week, emphasizing movement patterns. Goblet squats, dumbbell Romanian deadlifts, and planks. Allow 4–6 weeks before loading an Olympic barbell.
+- **Returning from injury:** start on the uninjured side and work on stability and proprioception before loading. Check symmetry with a single-leg hop test before resuming intervals.
+- **Very high running volume (e.g., ultra build):** reduce strength work to one 30 min session a week, focusing on core, ankle, and gluteus medius. Maintain the patterns without building up DOMS.
+- **No equipment at home:** bodyweight work can cover a beginner's base phase. Bulgarian split squats with a loaded backpack, hip thrusts off the edge of a couch, single-leg calf raises, and planks. This limits maximal-strength development: enough for a recreational runner, but a competitive athlete will eventually need a gym.
+
+---
+
+## 8. Trail-specific work
+
+What trail runners add to the above, especially during the specific phase:
+
+| Type | Exercises | Frequency | Purpose |
+|---|---|---|---|
+| **Eccentric** | Slow step-downs, eccentric squats, Nordic curls | 1–2 times/week | Prepare quads and hamstrings for long descents |
+| **Reactive plyometrics** | Single-leg hops, lateral jumps, repeated jumps | 1–2 times/week | Ankle stiffness and responsiveness on uneven ground |
+| **Proprioception** | Single-leg balance on an unstable surface, eyes closed | Daily, 5 min | Ankle control on technical ground |
+| **Loaded climbs** | High step-ups with a backpack, brisk incline treadmill walking | Once/week | Long climbs done at a walk |
+
+Real mountain descents provide the best eccentric stimulus. In the specific phase, one run per week with long descents replaces some gym-based eccentric work.
+
+---
+
+## 9. Strength as a goal in its own right
+
+For anyone training to get stronger, build muscle, or improve long-term health, whether or not they run.
+
+When starting or returning, calibrate with a few sets, steady technique, and several reps in reserve. Do not require a known 1RM. The ranges and tests below are for athletes who already tolerate regular training.
+
+### Principles
+
+- **Progressive overload:** more load, more reps, or more sets over time.
+- **Manage effort with RIR** (reps in reserve): most sets at 1–3 RIR, without routinely going to failure.
+- **By goal:**
+
+| Goal | Reps | Sets per muscle group per week | Rest |
+|---|---|---|---|
+| Maximal strength | 1–6 at 80–90% | 6–10 on the main lifts | 2–4' |
+| Hypertrophy | 6–15 | 10–20 | 1–3' |
+| General health | 6–15 | 6–10 | 1–2' |
+
+- Train each muscle group at least twice per week.
+
+### Scheduling
+
+| Days | Split |
 |---|---|
-| **2–3** | Cuerpo entero |
-| **4** | Torso / pierna × 2 |
-| **5–6** | Empuje / tirón / pierna, o torso / pierna + cuerpo entero |
+| **2–3** | Full body |
+| **4** | Upper/lower × 2 |
+| **5–6** | Push/pull/legs, or upper/lower + full body |
 
-### Progresión
+### Progression
 
-- **Doble progresión**: rango de repeticiones (p. ej. 3 × 8–12). Cuando todas las series llegan al tope con RIR ≥ 1, se sube la carga un 2,5–5 % y se vuelve al principio del rango.
-- Bloques de 4–6 semanas con una semana de descarga (mitad de series, misma carga).
-- Test cada 8–12 semanas con un 1RM estimado (por ejemplo, el peso que permite 3–5 repeticiones a RIR 1), no con 1RM reales.
+- **Double progression:** use a rep range (e.g., 3 × 8–12). When all sets reach the top of the range with at least 1 RIR, increase load by 2.5–5% and return to the start of the range.
+- Use 4–6-week blocks with one deload week (half the sets, same load).
+- Test every 8–12 weeks using an estimated 1RM (e.g., a weight they can lift for 3–5 reps with 1 RIR), rather than testing an actual 1RM.
 
-### Si también corre
+### If the athlete also runs
 
-- La interferencia (§5) importa más con hipertrofia de pierna que con torso: si correr es secundario, prioriza la fuerza; si no, mantén la pierna en mantenimiento.
-- Proteína: 1,6–2,2 g/kg/día repartidos en 3–5 tomas.
+- Interference (§5) matters more for lower-body hypertrophy than for upper-body work. If running is secondary, prioritize strength. If running comes first, keep lower-body strength work at maintenance.
+- Protein: 1.6–2.2 g/kg/day across 3–5 meals.

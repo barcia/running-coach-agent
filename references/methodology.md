@@ -1,241 +1,241 @@
-# Metodología de entrenamiento
+# Training methodology
 
-Principios para planificar, ajustar y aconsejar en running y trail. Las sesiones concretas y sus progresiones están en `sessions.md`.
+Principles for planning, adjusting, and advising on road and trail running. See `sessions.md` for specific workouts and progressions.
 
-**Contenido:** 1. Periodización · 2. Volumen · 3. Intensidad · 4. Carga · 5. Recuperación · 6. Trail · 7. Nutrición · 8. Taper y post-carrera
+**Contents:** 1. Periodization · 2. Volume · 3. Intensity · 4. Load · 5. Recovery · 6. Trail running · 7. Nutrition · 8. Taper and post-race recovery
 
 ---
 
-## 1. Periodización
+## 1. Periodization
 
-### Planificación móvil
+### Rolling planning
 
-Se planifica el bloque en grueso (semanas, fase, foco, sesiones clave) y la semana en detalle. Cada semana se revisa lo hecho y se detalla la siguiente. Un plan de 16 semanas cerrado el primer día se rompe en la tercera.
+Outline the block (weeks, phase, focus, key workouts) and plan the week in detail. Review what the athlete did each week and detail the next one. A rigid 16-week plan set on day one will have broken by week three.
 
-### Fases (modelo lineal, el de por defecto)
+### Phases (linear model, the default)
 
-| Fase | Duración típica | Objetivo | Rasgos |
+| Phase | Typical duration | Goal | Features |
 |---|---|---|---|
-| **Base** | 4–8 sem. | Motor aeróbico y tolerancia mecánica | Volumen al alza, umbral/subumbral, cuestas, rectas, fuerza pesada |
-| **Específica** | 4–8 sem. | Adaptarse a la carrera | Ritmo de carrera, tirada larga con contenido, VO2max si la distancia es corta |
-| **Taper** | 1–3 sem. | Llegar fresco sin perder forma | Ver §8 |
-| **Transición** | 1–3 sem. | Recuperar cuerpo y cabeza | Sin estructura, poco volumen, otros deportes |
+| **Base** | 4–8 weeks | Aerobic capacity and tolerance to mechanical load | Rising volume, threshold/sub-threshold, hills, strides, heavy strength work |
+| **Specific** | 4–8 weeks | Adapt to race demands | Race pace, long runs with quality work, VO2max for shorter distances |
+| **Taper** | 1–3 weeks | Arrive fresh without losing fitness | See §8 |
+| **Transition** | 1–3 weeks | Recover physically and mentally | Unstructured, low volume, other sports |
 
-### Otros modelos
+### Other models
 
-| Modelo | Cuándo | Idea |
+| Model | When to use it | Approach |
 |---|---|---|
-| **Bloques** | Experimentados, ultras | Una cualidad dominante por bloque de 2–4 semanas (volumen → fuerza → específico) |
-| **Embudo (Canova)** | Ruta con buena base | Trabajo general a ambos lados del ritmo objetivo que converge hacia él |
-| **Inverso** | Trail/ultra con terreno muy particular | Lo específico y largo primero, se afina después |
-| **Ondulante** | Varias carreras por temporada | Varios estímulos cada semana y mini-tapers frecuentes |
+| **Block** | Experienced athletes, ultras | One main training quality per 2–4-week block (volume → strength → race-specific work) |
+| **Funnel (Canova)** | Road runners with a solid base | General work on either side of goal pace that converges on it |
+| **Reverse** | Trail or ultras on highly distinctive terrain | Start with long, specific work, then sharpen |
+| **Undulating** | Multiple races in a season | Several stimuli each week and frequent mini-tapers |
 
-### Pasar de fase
+### Moving between phases
 
-- **Base → específica**: volumen estable 3+ semanas, sin molestias, sesiones de umbral cumplidas con soltura.
-- **Específica → taper**: por calendario, contando hacia atrás desde la carrera.
-- Si falta base para el plazo disponible, adapta la fase específica y revisa el objetivo antes de comprimir la carga.
-
----
-
-## 2. Volumen
-
-### Cuánto subir
-
-- No hay un porcentaje mágico. La regla del 10 % semanal no ha demostrado prevenir lesiones.
-- Lo que sí se asocia con más lesiones es **una sesión mucho más larga de lo habitual**: correr más de un 10 % por encima de la sesión más larga de los últimos 30 días aumenta el riesgo, y más cuanto mayor es el salto (Frandsen et al., 2025, más de 5.000 corredores).
-- Sube el volumen semanal desde la carga actualmente tolerada. Tras un parón, comprueba la respuesta a esfuerzos fáciles antes de acercarte al volumen histórico.
-
-### Descargas
-
-- Cada 3–5 semanas de carga, o antes si se acumulan señales (§5).
-- Volumen al 60–70 % de la semana más alta del bloque; se mantiene algo de intensidad con menos volumen.
-- Recupera el volumen previo solo si el atleta ha asimilado la carga y la fase lo permite.
-
-### Reparto semanal
-
-- Tirada larga: orientativamente 25–35 % del volumen semanal; con poco volumen semanal, el límite lo pone el tiempo (§7 de `sessions.md`).
-- Al menos un día fácil entre sesiones duras.
-- Al menos un día sin correr si el atleta tiene historial de lesiones o corre 5 días o menos.
-
-### Tiempo en pies (trail y ultra)
-
-En montaña la carga se mide por **tiempo y D+**, no por kilómetros. Para comparar semanas con distinto terreno, usa km-esfuerzo (§6).
+- **Base → specific**: stable volume for 3+ weeks, no symptoms, and threshold workouts completed comfortably.
+- **Specific → taper**: work backward from race day.
+- If the athlete lacks the base for the time available, adapt the specific phase and revisit the goal before compressing the load.
 
 ---
 
-## 3. Intensidad
+## 2. Volume
 
-### Distribución
+### How much to increase
 
-Los modelos polarizado (80/20) y piramidal dan resultados parecidos (Rosenblat et al., 2025). Orientaciones para bloques de desarrollo con continuidad; en calibración o retorno puede ser todo fácil:
+- There is no magic percentage. The 10% weekly rule has not been shown to prevent injury.
+- What is associated with more injuries is **a single run much longer than usual**: running more than 10% farther than the longest run in the past 30 days increases risk, with greater risk for bigger jumps (Frandsen et al., 2025, more than 5,000 runners).
+- Increase weekly volume from the load the athlete currently tolerates. After a break, check their response to easy work before approaching historical volume.
 
-- **75–90 % del tiempo en fácil** (Z1–Z2).
-- **10–25 % en calidad**, cada sesión con un propósito.
-- **Sin zona gris por inercia**: rodajes que se van a Z3 porque sí cansan sin dar el estímulo de una sesión de calidad. Z3 con intención (ritmo maratón, subumbral) es una herramienta, no un error.
+### Deloads
 
-### Qué sesión en qué fase
+- Every 3–5 weeks of loading, or earlier if warning signs accumulate (§5).
+- Cut volume to 60–70% of the block's highest-volume week; retain some intensity at lower volume.
+- Return to the previous volume only when the athlete has absorbed the load and the phase allows it.
 
-- **Base**: umbral y subumbral, cuestas, rectas.
-- **Específica**: ritmo de carrera; VO2max en 5K–media; tirada larga con contenido en media y maratón; back-to-back y montaña en trail.
-- **Mantenimiento**: rectas y algo de umbral si ya los tolera y encajan en la fase.
+### Weekly distribution
 
-### Herramientas de prescripción
+- Long run: roughly 25–35% of weekly volume; with low weekly volume, use duration as the limit (`sessions.md` §7).
+- At least one easy day between hard workouts.
+- At least one day without running if the athlete has a history of injury or runs 5 days a week or fewer.
 
-| Herramienta | Para qué | Limitación |
+### Time on feet (trail and ultra)
+
+In the mountains, measure load by **time and elevation gain**, rather than distance. Use effort kilometers to compare weeks on different terrain (§6).
+
+---
+
+## 3. Intensity
+
+### Distribution
+
+Polarized (80/20) and pyramidal models yield similar results (Rosenblat et al., 2025). These are guidelines for development blocks with consistent training; calibration or return-to-training weeks can be entirely easy:
+
+- **75–90% of time easy** (Z1–Z2).
+- **10–25% quality**, with a purpose for every workout.
+- **Avoid drifting into the gray zone**: easy runs that drift into Z3 add fatigue without the stimulus of a quality workout. Deliberate Z3 work (marathon pace, sub-threshold) is a useful tool.
+
+### Workouts by phase
+
+- **Base**: threshold and sub-threshold, hills, strides.
+- **Specific**: race pace; VO2max for 5K through half marathon; long runs with quality work for half and full marathons; back-to-backs and mountain work for trail.
+- **Maintenance**: strides and some threshold work if the athlete already tolerates them and they fit the phase.
+
+### Prescribing intensity
+
+| Tool | Use | Limitation |
 |---|---|---|
-| **Ritmo** | Series y sesiones de calidad | No se ajusta solo a cuestas, calor ni viento |
-| **FC** | Techo de los rodajes; control del umbral | Llega tarde en series cortas; sube con calor, deriva en sesiones largas |
-| **RPE (1–10)** | Montaña, calor, altitud, días raros | Hay que calibrarla con el atleta |
-| **Potencia** | Pacing en subidas en trail | No comparable entre dispositivos |
+| **Pace** | Intervals and quality workouts | Does not adjust for hills, heat, or wind on its own |
+| **Heart rate** | Cap easy runs and monitor threshold | Lags on short reps, rises in heat, and drifts on long workouts |
+| **RPE (1–10)** | Mountains, heat, altitude, off days | Calibrate with the athlete |
+| **Power** | Pacing uphill on trails | Not comparable across devices |
 
-Si FC y RPE no cuadran (FC baja con RPE alto, o FC alta con RPE bajo), busca la causa: fatiga acumulada, calor, deshidratación, falta de sueño o enfermedad incubándose. Esa discrepancia es más informativa que cualquiera de las dos por separado.
-
----
-
-## 4. Carga
-
-Valora la carga con los datos disponibles:
-
-- **Volumen semanal** (km, tiempo y D+) de las últimas 4–8 semanas.
-- **Sesiones duras** de las últimas 2 semanas y cómo salieron (ritmo frente a objetivo, RPE).
-- **Carga y efecto de entrenamiento por actividad**, si la fuente los ofrece y hace falta afinar.
-- **Picos**: sesión más larga de la semana frente a la más larga de los 30 días anteriores.
-
-La relación aguda/crónica (ACWR) sirve como idea (una semana mucho más dura que las cuatro anteriores es arriesgada), pero sus umbrales no son fiables: no la uses como semáforo ni la calcules a mano.
-
-**Señal de progreso real**: mismo ritmo a menor FC, o más rápido al mismo RPE, en sesiones comparables. Compara series con series y rodajes con rodajes, en condiciones parecidas.
+If heart rate and RPE disagree (low HR and high RPE, or high HR and low RPE), look for the cause: accumulated fatigue, heat, dehydration, lack of sleep, or an illness coming on. The discrepancy is more informative than either measure alone.
 
 ---
 
-## 5. Recuperación
+## 4. Load
+
+Assess load with the data available:
+
+- **Weekly volume** (km, time, and elevation gain) over the past 4–8 weeks.
+- **Hard workouts** over the past 2 weeks and how they went (pace versus target, RPE).
+- **Load and training effect per activity**, if the source provides them and more detail is needed.
+- **Spikes**: compare the longest workout of the week with the longest of the preceding 30 days.
+
+The acute-to-chronic workload ratio (ACWR) is useful as a concept (a week much harder than the previous four is risky), but its cutoffs are unreliable. Do not use it as a pass/fail signal or calculate it by hand.
+
+**A sign of real progress**: the same pace at a lower heart rate, or a faster pace at the same RPE, in comparable workouts. Compare intervals with intervals and easy runs with easy runs, in similar conditions.
+
+---
+
+## 5. Recovery
 
 ### HRV
 
-Si tienes HRV, lee su **tendencia** frente al rango base personal, cuando esté disponible. Si falta el rango base, describe la tendencia a partir de mediciones comparables sin afirmar que está alta o baja para el atleta.
+If HRV is available, look at its **trend** against the athlete's personal baseline range, when known. If the baseline is missing, describe the trend from comparable readings without claiming it is high or low for that athlete.
 
-| Situación | Lectura | Acción |
+| Situation | Interpretation | Action |
 |---|---|---|
-| Media semanal dentro del rango, estable o subiendo | Compatible con buena recuperación | Seguir el plan de la fase si las sensaciones acompañan |
-| Un día bajo, tendencia estable | Ruido | Seguir el plan |
-| Media semanal por debajo del rango 3+ días | Posible recuperación insuficiente | Contrastar con sueño, sensaciones y rendimiento antes de ajustar |
-| Por debajo del rango + mal sueño + FC reposo alta + piernas mal | Fatiga real | Descarga de 3–5 días |
+| Weekly average within range, stable or rising | Consistent with good recovery | Follow the phase plan if the athlete also feels good |
+| One low day, stable trend | Noise | Follow the plan |
+| Weekly average below range for 3+ days | Possible under-recovery | Check sleep, how they feel, and performance before adjusting |
+| Below range + poor sleep + high resting HR + heavy legs | Genuine fatigue | Deload for 3–5 days |
 
-En atletas muy entrenados la HRV puede perder sensibilidad. Combínala siempre con lo que diga el atleta.
+HRV can become less sensitive in highly trained athletes. Always combine it with what the athlete reports.
 
-### FC en reposo
+### Resting heart rate
 
-- 5+ ppm por encima de lo habitual varios días seguidos: fatiga, enfermedad incubándose o estrés.
-- Bajando a lo largo de semanas: buena adaptación aeróbica.
+- 5+ bpm above usual for several days in a row: fatigue, an illness coming on, or stress.
+- Falling across weeks: good aerobic adaptation.
 
-### Sueño
+### Sleep
 
-- Por debajo de 7 h de forma sostenida, el riesgo de lesión sube claramente.
-- Con poco sueño, se mantiene la sesión clave si las demás señales están bien y se recorta el volumen fácil, no al revés.
-- Horarios regulares mejoran la HRV más que dormir mucho un día suelto.
+- Consistently sleeping under 7 h substantially increases injury risk.
+- After poor sleep, keep the key workout if the other signs are good and trim easy volume first.
+- Regular sleep times improve HRV more than sleeping a lot on a single day.
 
-### Señales combinadas
+### Combined signals
 
-- HRV baja + fatiga alta + rendimiento estancado → semana de descarga.
-- FC en reposo alta + mal sueño + garganta o malestar → no entrenar fuerte hasta que se normalice.
-- Molestias recurrentes + desgana → revisar la carga crónica y el descanso, no solo la semana.
+- Low HRV + high fatigue + stalled performance → deload week.
+- High resting HR + poor sleep + sore throat or malaise → avoid hard training until back to normal.
+- Recurring aches + low motivation → review long-term load and rest, not just this week's plan.
 
-### Modalidades
+### Recovery methods
 
-| Modalidad | Evidencia | Uso |
+| Method | Evidence | Use |
 |---|---|---|
-| **Sueño** | Fuerte | La más eficaz de todas |
-| **Agua fría** (11–15 °C, 10–15 min) | Moderada | Baja agujetas tras carrera. **No tras fuerza**: atenúa la adaptación |
-| **Recuperación activa** | Moderada | 20–30 min muy suave |
-| **Compresión** | Moderada tras el ejercicio | Sensación de recuperación, poco más |
-| **Masaje, foam roller** | Baja-moderada | Efecto sobre todo perceptivo |
+| **Sleep** | Strong | The most effective method |
+| **Cold-water immersion** (11–15 °C, 10–15 min) | Moderate | Reduces post-race soreness. **Not after strength work**: can blunt adaptation |
+| **Active recovery** | Moderate | 20–30 min very easy |
+| **Compression** | Moderate after exercise | Helps the athlete feel more recovered; little beyond that |
+| **Massage, foam rolling** | Low to moderate | Mainly affects perceived recovery |
 
 ---
 
-## 6. Trail
+## 6. Trail running
 
-### Desnivel
+### Elevation gain
 
-| Método | Fórmula | Uso |
+| Method | Formula | Use |
 |---|---|---|
-| **Regla simple** | 100 m D+ ≈ 1 km | Estimación rápida |
-| **km-esfuerzo (ITRA)** | km + D+ (m) / 100 | Comparar semanas y carreras |
-| **GAP (Minetti)** | Coste según pendiente | Ritmo ajustado por pendiente, si está disponible |
+| **Rule of thumb** | 100 m of gain ≈ 1 km | Quick estimate |
+| **Effort kilometers (ITRA)** | km + elevation gain (m) / 100 | Compare weeks and races |
+| **GAP (Minetti)** | Energy cost by gradient | Grade-adjusted pace, if available |
 
-El D+ que mide el GPS puede desviarse hasta un 30 %: úsalo con margen.
+GPS elevation gain can be off by up to 30%, so allow for error.
 
-### Terreno técnico
+### Technical terrain
 
-- Baja el ritmo pero **no** la carga, sobre todo la muscular.
-- En bajadas largas el daño excéntrico manda: hay que entrenarlas (excéntricos en `strength.md`, bajadas reales en la fase específica).
-- Tiradas largas de montaña por tiempo y D+.
+- Slow the pace, but **do not assume lower load**, especially muscular load.
+- Eccentric muscle damage dominates on long descents. Train for them (eccentrics in `strength.md`, real descents in the specific phase).
+- Plan mountain long runs by time and elevation gain.
 
-### Calor
+### Heat
 
-Para carreras con más de 25 °C previstos:
-- 10–14 días de exposición con ejercicio de 60 min o más que haga sudar; los efectos empiezan hacia el día 5.
-- Si no es posible: sesiones en interior con ropa de más o baño caliente (30–40 min a 40 °C) tras el entreno.
-- Reexponer 2–4 días antes de la carrera para no perder la adaptación.
+For races forecast to be warmer than 25 °C:
+- 10–14 days of exposure with 60 min or more of exercise that induces sweating; effects start around day 5.
+- If that is not possible: indoor sessions with extra layers, or a hot bath (30–40 min at 40 °C) after training.
+- Expose the athlete again 2–4 days before the race to retain adaptation.
 
-### Altitud
+### Altitude
 
-Para carreras por encima de 2.000 m:
-- Lo ideal es vivir en altura y entrenar abajo (2.000–2.500 m, unas 3 semanas), con respuesta muy individual.
-- Sin esa opción: llegar con 48 h o menos de antelación, o con 2+ semanas. Evitar llegar 3–10 días antes, cuando el rendimiento cae antes de adaptarse.
+For races above 2,000 m:
+- Ideally, live high and train low (2,000–2,500 m, around 3 weeks). Response varies considerably by athlete.
+- If that is not an option, arrive no more than 48 h before the race or at least 2 weeks ahead. Avoid arriving 3–10 days before, when performance drops before adaptation sets in.
 
 ---
 
-## 7. Nutrición
+## 7. Nutrition
 
-### Hidratos según la sesión
+### Carbohydrates by workout
 
-Marco «fuel for the work required»: comer según lo que pide cada sesión.
-- **Sesiones de calidad, tiradas largas y todo lo que sea Z3 o más**: con hidratos disponibles, antes y durante.
-- **Rodajes fáciles**: se pueden hacer con menos hidratos (en ayunas por la mañana) como herramienta, nunca en sesiones de calidad.
-- El riesgo real en corredores que se exigen es comer **de menos**: baja disponibilidad energética (RED-S) → lesiones óseas, peor recuperación, alteraciones hormonales. Si el atleta pierde peso sin buscarlo, se lesiona del hueso o se estanca con fatiga, sospecha de eso.
+“Fuel for the work required”: eat according to the demands of each workout.
+- **Quality workouts, long runs, and anything at Z3 or above**: have carbohydrates available before and during the session.
+- **Easy runs**: lower carbohydrate availability (a fasted morning run) can be used as a tool, but never for quality work.
+- The main risk in runners who train hard is **underfueling**: low energy availability (RED-S) → bone injuries, poorer recovery, hormonal disruptions. Consider it if the athlete unintentionally loses weight, develops a bone injury, or stalls while fatigued.
 
-### Durante la carrera
+### During the race
 
-| Duración | Hidratos | Notas |
+| Duration | Carbohydrates | Notes |
 |---|---|---|
-| < 1 h | 0–30 g/h | Basta con enjuagar la boca |
-| 1–2,5 h | 30–60 g/h | Glucosa sola vale |
-| 2,5–4 h | 60–90 g/h | Glucosa + fructosa |
-| > 4 h | 80–120 g/h si el intestino está entrenado | Varias fuentes; muchos toleran 60–90 g/h |
+| < 1 h | 0–30 g/h | A mouth rinse is enough |
+| 1–2.5 h | 30–60 g/h | Glucose alone is fine |
+| 2.5–4 h | 60–90 g/h | Glucose + fructose |
+| > 4 h | 80–120 g/h if the gut is trained | Multiple sources; many tolerate 60–90 g/h |
 
-### Entrenar el intestino
+### Training the gut
 
-- Practicar la comida de carrera en las tiradas largas de la fase específica, al menos una por semana, con los mismos productos y cantidades.
-- La tolerancia mejora en pocas semanas de práctica.
-- En esfuerzos de más de 2 h, empezar a comer desde la primera hora.
+- Practice race fueling on long runs in the specific phase, at least once a week, using the same products and amounts.
+- Tolerance improves within a few weeks of practice.
+- For efforts over 2 h, start taking in fuel within the first hour.
 
 ---
 
-## 8. Taper y post-carrera
+## 8. Taper and post-race recovery
 
-### Taper por distancia
+### Taper by distance
 
-Un buen taper mejora el rendimiento en torno a un 2–3 %.
+A good taper improves performance by around 2–3%.
 
-| Distancia | Duración | Volumen | Notas |
+| Distance | Duration | Volume | Notes |
 |---|---|---|---|
-| **5K** | 5–7 días | ~75 % | 1–2 sesiones cortas e intensas |
-| **10K** | 7–10 días | 60–75 % | Una sesión a ritmo carrera al inicio |
-| **Media** | 10–14 días | Hasta ~50 % | Última tirada larga 10–12 días antes |
-| **Maratón** | 2–3 sem. | 80 % → 60 % → 40 % | Última tirada larga 3 semanas antes |
-| **Ultra** | 2–3 sem. | Como maratón, más individual | Último esfuerzo grande 3 semanas antes |
+| **5K** | 5–7 days | ~75% | 1–2 short, intense workouts |
+| **10K** | 7–10 days | 60–75% | One race-pace workout early in the taper |
+| **Half marathon** | 10–14 days | Down to ~50% | Last long run 10–12 days out |
+| **Marathon** | 2–3 weeks | 80% → 60% → 40% | Last long run 3 weeks out |
+| **Ultra** | 2–3 weeks | As for a marathon, with more individual variation | Last big effort 3 weeks out |
 
-- Se recorta el **volumen**, no la intensidad ni la frecuencia.
-- Mejor recortar mucho al principio y poco al final.
-- Más de 3 semanas de taper empieza a costar forma.
+- Reduce **volume** while preserving intensity and frequency.
+- Make the bigger cuts early and smaller cuts toward the end.
+- Beyond 3 weeks, a taper starts to cost fitness.
 
-### Después de la carrera
+### After the race
 
-| Carrera | Mínimo antes de volver a la calidad |
+| Race | Minimum before returning to quality work |
 |---|---|
-| 10K | 3–5 días |
-| Media | 7–10 días |
-| Maratón | 2–3 semanas (primera, casi sin correr) |
-| Ultra trail | 2–4 semanas, según el daño de las bajadas |
+| 10K | 3–5 days |
+| Half marathon | 7–10 days |
+| Marathon | 2–3 weeks (almost no running in the first week) |
+| Trail ultra | 2–4 weeks, depending on muscle damage from the descents |
 
-Para volver a la calidad: sin molestias, sueño normal, ganas de entrenar y buena respuesta al trabajo fácil. Si hay HRV comparable, úsala como señal adicional, no como requisito.
+Return to quality when the athlete is free of symptoms, sleeping normally, keen to train, and responding well to easy work. Use comparable HRV as an additional signal if available, not as a requirement.

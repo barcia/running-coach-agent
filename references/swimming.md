@@ -1,197 +1,197 @@
-# Natación
+# Swimming
 
-Natación con dos usos: **apoyo al corredor** (§1–7) o **deporte propio** para quien nada por su cuenta, en piscina o aguas abiertas (§8). Las métricas (§5) sirven para los dos.
+Swim either **to support running** (§§1–7) or **as a sport in its own right**, in the pool or open water (§8). The metrics (§5) apply to both.
 
-**Contenido:** 1. Cuándo usarla (corredor) · 2. Cuándo no · 3. Limitaciones para el corredor · 4. Sesiones tipo · 5. Métricas y zonas · 6. Programación en un plan de running · 7. Reglas · 8. Natación como deporte propio
+**Contents:** 1. When to use it (runners) · 2. When not to use it · 3. Limitations for runners · 4. Sample workouts · 5. Metrics and zones · 6. Scheduling swims in a running plan · 7. Practical rules · 8. Swimming as a main sport
 
-> **Principio rector (corredor)**: es el cross-training **menos específico** para correr (postura horizontal, cadena cinética distinta, propulsión por brazos). **No construye forma de carrera**: vale como herramienta de recuperación o lesión, o como alternativa cuando no se puede correr.
-
----
-
-## 1. Cuándo usar natación
-
-| Contexto | Por qué tiene sentido |
-|----------|----------------------|
-| **Recovery activo** | Cero impacto, presión hidrostática reduce inflamación, movilidad de hombros/cadera. |
-| **Lesión que prohíbe correr y bici** (ej: rodilla específica, fractura por estrés en pierna) | Mantiene fitness cardiovascular cuando todo lo demás está prohibido. |
-| **Hot weather** | Cuando correr fuera no es viable y no hay rodillo, la piscina es alternativa. |
-| **Movilidad torácica y de hombros** | Especialmente útil para atletas con tendencia a postura cerrada de tronco. |
-| **Trabajo respiratorio** | Mejora control diafragmático y tolerancia a CO2. Transferencia parcial a carrera. |
-| **Atleta que disfruta nadando** | El factor adherencia importa. Si correr le aburre y le motiva nadar, mejor que descanse pasivo. |
-
-## 2. Cuándo NO usar natación (como corredor)
-
-- Como **sustituto de la calidad de carrera**: la transferencia es mínima.
-- En **fase específica** salvo recovery: ocupa tiempo que el atleta debería dedicar a correr.
-- Si el atleta **no sabe nadar técnicamente** y la sesión es estresante: el coste de aprender nado eficiente es alto. Mejor bici.
-- En las **48h previas a una carrera**: cero estímulo extra, salvo flotar en piscina como ritual de recuperación.
+> **Guiding principle for runners:** Swimming is the **least running-specific** form of cross-training: the body is horizontal, the kinetic chain is different, and the arms provide propulsion. **It does not build running-specific fitness**; use it for recovery, during injury, or as an alternative when running is not possible.
 
 ---
 
-## 3. Limitaciones para el corredor
+## 1. When to use swimming
 
-1. **Postura horizontal**: el sistema cardiovascular trabaja distinto. La FC máxima en agua suele ser **~10-13 lpm más baja** que corriendo.
-2. **Cadena cinética distinta**: la natación recluta dorsales, redondos, deltoides. Las piernas hacen poco más del 10-15% de la propulsión en estilo crol. La transferencia a la cadena de carrera es muy limitada.
-3. **Eficiencia técnica**: un nadador novato gasta 3-4x más energía que uno técnico para la misma velocidad. Si la técnica es mala, la sesión es más fatigante neuromuscularmente que aeróbicamente.
-4. **No hay impacto**: bueno para recovery/lesión, pero también significa que **no entrena la cadena posterior** ni los estabilizadores que el corredor necesita.
-
----
-
-## 4. Sesiones tipo
-
-### Recovery — 20-30min
-
-Posterior a tirada larga o serie. Movilidad + circulación.
-
-```
-200-300m crol suave calentamiento
-4 × 100m alternando (50 crol + 50 espalda) — RPE 3-4
-200m kick board piernas suave
-200m crol nado suave
-200m enfriamiento mixto
-```
-
-### Continuo aeróbico — 30-45min
-
-Sustituto de rodaje cuando hay lesión.
-
-```
-300m calentamiento mixto
-3 × 400m crol Z2-Z3 — descanso 30s
-200m kick board
-200m vuelta a la calma
-```
-
-Atleta no técnico: cambiar el bloque principal a series más cortas (8 × 100m con descanso 20s) para mantener la calidad técnica.
-
-### Intervalos cortos — 30-40min
-
-Trabajo de umbral sin impacto. Útil en lesión.
-
-```
-400m calentamiento progresivo
-6-8 × 100m fuerte (Z4) — descanso 20-30s entre rep
-200m suave
-4 × 50m sprint (Z5) — descanso 30s
-200m vuelta a la calma
-```
-
-### Sesión de piernas (kick) — 25-30min
-
-Útil cuando hay lesión de rodilla específica que tolera flotación pero no impacto, o como complemento.
-
-```
-200m calentamiento crol
-8 × 50m kick board (sólo piernas) — descanso 30s
-4 × 100m crol normal — descanso 20s
-100m vuelta a la calma
-```
-
----
-
-## 5. Métricas y zonas
-
-- **CSS (Critical Swim Speed)**: equivalente al umbral en carrera. Test típico: 400m a tope + 200m a tope, fórmula: CSS = (400 - 200) / (T400 - T200). Útil para zonificar si el atleta entrena natación con cierta seriedad.
-- **T1500** o **T1000**: tiempo en distancia objetivo. Más sencillo de medir.
-- **FC en agua**: complicada de medir bien (relojes pierden señal, banda no funciona en agua salada). Si se quiere zonar por FC, usar un reloj con sensor óptico apto para natación y aceptar margen de error.
-- **RPE** es perfectamente válido para un corredor que nada como cross-training, sin obsesionarse con métricas.
-
----
-
-## 6. Programación dentro del plan running
-
-### Como recovery (lo más común)
-
-```
-Lun:  Descanso
-Mar:  Calidad carrera
-Mié:  Rodaje Z2
-Jue:  Calidad carrera
-Vie:  Natación recovery 30min   (alternativa a descanso)
-Sáb:  Tirada larga
-Dom:  Rodaje recovery + natación 20min
-```
-
-### Lesión que prohíbe correr y bici (raro pero ocurre)
-
-Mantener fitness aeróbico con natación 4-5 sesiones/semana. La pérdida de fitness running es **mayor** que con bici (la transferencia es menor), pero en bloques cortos (2-3 semanas) es defendible.
-
-```
-Lun:  Natación continuo 45min
-Mar:  Natación intervalos 35min + fuerza
-Mié:  Descanso o natación recovery 25min
-Jue:  Natación continuo 45min
-Vie:  Fuerza completa
-Sáb:  Natación larga 60-75min
-Dom:  Descanso
-```
-
-### Aclimatación al calor (uso lateral)
-
-La natación en piscina caliente (>28°C) se ha estudiado como protocolo pasivo de aclimatación al calor — ver `methodology.md` §6. No es la herramienta principal pero puede sumar.
-
----
-
-## 7. Reglas operativas
-
-1. **Técnica antes que volumen.** 30min de natación técnica > 60min de natación mala. Si el atleta nada con muchas resistencias, es mejor menos minutos.
-2. **No alargar la sesión por inercia.** El corredor que nada por recovery debe parar cuando toca, no llegar a fatiga.
-3. **Ojo con la rotación de hombros**: nadar mucho con técnica mediocre genera molestias en deltoides/manguito. Si hay dolor de hombro al nadar, parar.
-4. **Pull buoy + paddles** se evita en corredor amateur — añade estímulo de fuerza específico de nado que no tiene utilidad para correr y aumenta riesgo de hombro.
-5. **Hidratación**: nadar deshidrata más de lo que parece (no hay sudor visible). Beber en sesiones >40min.
-6. **Nadar con piscina cerrada** vs aguas abiertas: la segunda añade variable de orientación, oleaje, traje de neopreno — irrelevante para un corredor que nada como cross-training, salvo que sea triatleta.
-
----
-
-## 8. Natación como deporte propio
-
-Para quien nada por su cuenta: piscina, máster, aguas abiertas, travesías o la natación del triatlón. Aquí sí se busca rendimiento en el agua, y las reglas de §7 pensadas para el corredor (sin palas, sin pull buoy) se relajan.
-
-### La técnica manda
-
-En natación la técnica explica más rendimiento que la forma física. Cada sesión lleva un bloque técnico, y si el estilo es pobre conviene una clase o un vídeo grabado desde fuera del agua.
-- Ejercicios útiles: crol a un brazo, *catch-up*, 6 patadas y 1 brazada, *sculling*, puño cerrado.
-- Respiración bilateral (cada 3) como base, aunque se compita respirando a un lado.
-
-### Referencia de intensidad: CSS
-
-Sin CSS fiable, usa RPE y calidad técnica. Reserva el test para quien ya nada con continuidad y tolera esfuerzos intensos. Con tiempos en segundos, el ritmo CSS por 100 m es `(T400 − T200) / 2`:
-
-| Intensidad | Ritmo /100 m | Uso |
-|---|---|---|
-| Aeróbico | CSS + 8–15 s | Base, series largas |
-| Umbral | CSS ± 2 s | Serie principal de calidad |
-| Rápido | CSS − 3–6 s | VO2max, series cortas |
-| Sprint | A tope | 25–50 m con recuperación completa |
-
-Si se usa CSS, revisarlo cada 6–8 semanas en condiciones comparables.
-
-### Estructura de sesión y semana
-
-- Al empezar o retomar, usa tramos fáciles con descansos suficientes para mantener la técnica. Los volúmenes siguientes son ejemplos para nadadores con continuidad.
-- Sesión: calentamiento (300–600 m) · técnica (200–400 m) · serie principal · vuelta a la calma (200 m). Total habitual de 2.000 a 3.500 m.
-- Frecuencia antes que volumen: 3 sesiones de 2.500 m mejoran más que 1 de 6.000 m.
-
-| Sesiones | Estructura |
+| Situation | Why it makes sense |
 |---|---|
-| **2** | Técnica + aeróbico · CSS |
-| **3** | + continua larga o aguas abiertas |
-| **4** | + velocidad (series cortas, sprints) |
+| **Active recovery** | No impact; hydrostatic pressure reduces inflammation; encourages shoulder and hip mobility. |
+| **Injury rules out running and cycling** (e.g., certain knee injuries or a leg stress fracture) | Helps maintain cardiovascular fitness when the other options are ruled out. |
+| **Hot weather** | The pool is an alternative when running outside is not feasible and there is no indoor bike trainer. |
+| **Thoracic and shoulder mobility** | Especially useful for athletes who tend to round their upper bodies. |
+| **Breathing work** | Improves diaphragmatic control and CO2 tolerance, with some carryover to running. |
+| **The athlete enjoys swimming** | Adherence matters. If they are bored with running and motivated to swim, that can be better than passive rest. |
 
-### Escalera de la serie CSS
+## 2. When not to use swimming (for runners)
 
-8 × 100 r15" → 10 × 100 r15" → 6 × 200 r20" → 4 × 300 r30" → 3 × 400 r30". Avanza en fase de desarrollo si mantiene ritmo, técnica y buena recuperación. No cambies el CSS por una sola sesión.
+- As a **substitute for a quality running workout**: there is very little carryover.
+- In the **race-specific phase**, except for recovery: it takes time away from running.
+- If the athlete **lacks swimming technique** and the workout is stressful: learning to swim efficiently is demanding. Cycling is a better choice.
+- In the **48 h before a race**: no additional training stimulus, apart from floating in the pool as a recovery ritual.
 
-### Aguas abiertas
+---
 
-- Orientación: levantar la vista cada 6–9 brazadas; practicarlo también en piscina.
-- Nadar series sin tocar la pared (giros sin voltereta) para acostumbrarse a nadar continuo.
-- Neopreno: probarlo antes de la travesía; cambia la flotación y cansa los hombros.
-- Frío: entrar poco a poco; con agua por debajo de 16 °C, tiempos cortos hasta aclimatarse.
-- Nunca nadar solo en aguas abiertas; boya de seguridad siempre.
+## 3. Limitations for runners
 
-### Hombro
+1. **Horizontal position:** cardiovascular demands differ. Maximal heart rate in the water is usually **about 10–13 bpm lower** than when running.
+2. **Different kinetic chain:** swimming recruits the lats, teres muscles, and deltoids. The legs provide little more than 10–15% of front-crawl propulsion. Carryover to the running kinetic chain is very limited.
+3. **Technical efficiency:** a novice swimmer uses 3–4 times as much energy as a skilled swimmer at the same speed. Poor technique makes the workout more fatiguing neuromuscularly than aerobically.
+4. **No impact:** helpful for recovery or injury, but swimming **does not train the posterior chain** or the stabilizers runners need.
 
-- Palas y pull buoy son útiles, pero en dosis moderadas y con técnica correcta.
-- Fuerza de manguito rotador y escápula 2 veces por semana: remo, rotaciones externas con goma, face pull.
-- Molestia de hombro al nadar → reducir volumen y palas, revisar técnica; si persiste, profesional.
+---
+
+## 4. Sample workouts
+
+### Recovery swim — 20–30 min
+
+After a long run or interval workout. Mobility and circulation.
+
+```
+200–300 m easy freestyle warm-up
+4 × 100 m alternating (50 m freestyle + 50 m backstroke) — RPE 3–4
+200 m easy kick with a kickboard
+200 m easy freestyle
+200 m mixed-stroke cool-down
+```
+
+### Steady aerobic swim — 30–45 min
+
+Easy-run substitute when injured.
+
+```
+300 m mixed-stroke warm-up
+3 × 400 m freestyle in Z2–Z3 — 30 s rest
+200 m kick with a kickboard
+200 m cool-down
+```
+
+For swimmers with limited technique, use shorter repeats in the main set (8 × 100 m with 20 s rest) to maintain stroke quality.
+
+### Short intervals — 30–40 min
+
+Threshold work without impact. Useful when injured.
+
+```
+400 m progressive warm-up
+6–8 × 100 m hard (Z4) — 20–30 s rest between reps
+200 m easy
+4 × 50 m sprint (Z5) — 30 s rest
+200 m cool-down
+```
+
+### Kick workout — 25–30 min
+
+Useful as a supplement or when a particular knee injury allows buoyant exercise but not impact.
+
+```
+200 m freestyle warm-up
+8 × 50 m kickboard (legs only) — 30 s rest
+4 × 100 m regular freestyle — 20 s rest
+100 m cool-down
+```
+
+---
+
+## 5. Metrics and zones
+
+- **CSS (Critical Swim Speed):** the swimming equivalent of running threshold. Typical test: 400 m all-out + 200 m all-out. Formula: `CSS = (400 - 200) / (T400 - T200)`. Useful for setting zones if the athlete takes swim training seriously.
+- **T1500** or **T1000:** time over the target distance. Simpler to measure.
+- **Heart rate in water:** hard to measure accurately (watches lose signal; chest straps do not work in salt water). If using HR zones, use a watch with a swim-capable optical sensor and allow for error.
+- **RPE** is sufficient for runners who swim as cross-training; do not obsess over metrics.
+
+---
+
+## 6. Scheduling swims in a running plan
+
+### For recovery (most common)
+
+```
+Mon: Rest
+Tue: Quality run
+Wed: Z2 run
+Thu: Quality run
+Fri: 30 min recovery swim (alternative to rest)
+Sat: Long run
+Sun: Recovery run + 20 min swim
+```
+
+### Injury that rules out running and cycling (uncommon)
+
+Maintain aerobic fitness with 4–5 swims per week. The loss of running-specific fitness is **greater** than it would be with cycling because the carryover is lower, but it is a reasonable option for short blocks (2–3 weeks).
+
+```
+Mon: 45 min steady swim
+Tue: 35 min interval swim + strength work
+Wed: Rest or 25 min recovery swim
+Thu: 45 min steady swim
+Fri: Full strength workout
+Sat: 60–75 min long swim
+Sun: Rest
+```
+
+### Heat acclimation (secondary use)
+
+Swimming in warm pools (>28 °C) has been studied as a passive heat-acclimation protocol; see `methodology.md` §6. It is not the main method, but it can contribute.
+
+---
+
+## 7. Practical rules
+
+1. **Technique before volume.** Thirty minutes with good technique beats sixty with poor technique. If the athlete creates a lot of drag, keep the swim shorter.
+2. **Do not extend the session without a reason.** A runner swimming for recovery should stop as planned, before getting fatigued.
+3. **Pay attention to shoulder rotation.** High swim volume with mediocre technique can cause deltoid or rotator cuff discomfort. If the shoulder hurts when swimming, stop.
+4. **Avoid combining a pull buoy and paddles** for amateur runners. It adds swim-specific strength work with no benefit for running and increases shoulder risk.
+5. **Hydration:** swimming dehydrates the athlete more than it seems, since sweat is not visible. Drink during sessions over 40 min.
+6. **Pool versus open water:** open water brings sighting, waves, and wetsuits into play. These matter little to runners who swim for cross-training, unless they are triathletes.
+
+---
+
+## 8. Swimming as a main sport
+
+For athletes who swim in their own right: pool swimming, masters swimming, open water, distance swims, or the swim leg of a triathlon. The aim here is performance in the water, so the runner-specific rules in §7 (no paddles, no pull buoy) can be relaxed.
+
+### Technique comes first
+
+Technique accounts for more of swim performance than fitness does. Include a technique set in every session. If the stroke needs work, consider a lesson or video filmed from outside the water.
+- Useful drills: single-arm freestyle, catch-up, six kicks per stroke, sculling, and closed-fist swimming.
+- Use bilateral breathing (every 3 strokes) as a foundation, even if the athlete races breathing to one side.
+
+### Intensity benchmark: CSS
+
+Without a reliable CSS, use RPE and stroke quality. Reserve the test for consistent swimmers who tolerate intense efforts. With times in seconds, CSS pace per 100 m is `(T400 − T200) / 2`:
+
+| Intensity | Pace /100 m | Use |
+|---|---|---|
+| Aerobic | CSS + 8–15 s | Base, long reps |
+| Threshold | CSS ± 2 s | Main quality set |
+| Fast | CSS − 3–6 s | VO2max, short reps |
+| Sprint | All-out | 25–50 m with full recovery |
+
+If using CSS, review it every 6–8 weeks under comparable conditions.
+
+### Workout and weekly structure
+
+- When starting or returning, use easy lengths with enough rest to preserve technique. The volumes below are examples for swimmers training consistently.
+- Workout: warm-up (300–600 m) · technique (200–400 m) · main set · cool-down (200 m). Typical total: 2,000 to 3,500 m.
+- Frequency before volume: 3 workouts of 2,500 m yield more improvement than 1 of 6,000 m.
+
+| Workouts | Structure |
+|---|---|
+| **2** | Technique + aerobic · CSS |
+| **3** | + Long continuous or open-water swim |
+| **4** | + Speed (short intervals, sprints) |
+
+### CSS set progression
+
+8 × 100 r15" → 10 × 100 r15" → 6 × 200 r20" → 4 × 300 r30" → 3 × 400 r30". Move up during a development phase if the athlete maintains pace and technique and recovers well. Do not change CSS based on a single workout.
+
+### Open water
+
+- Sighting: look up every 6–9 strokes; practice in the pool as well.
+- In the pool, do sets without touching the wall (turn without flipping) to get used to swimming continuously.
+- Try the wetsuit before the event; it changes buoyancy and tires the shoulders.
+- Cold: enter gradually; below 16 °C, keep swims short until acclimated.
+- Never swim alone in open water; always use a safety buoy.
+
+### Shoulders
+
+- Paddles and a pull buoy are useful in moderation, with good technique.
+- Strengthen the rotator cuff and shoulder blade muscles twice per week: rows, banded external rotations, and face pulls.
+- Shoulder discomfort while swimming → reduce volume and paddle use and review technique; see a professional if it persists.

@@ -1,208 +1,208 @@
-# Ciclismo
+# Cycling
 
-Bicicleta de ruta, MTB o rodillo, con dos usos: **apoyo al corredor** (§1–7) o **deporte propio** para quien le da más a la bici (§8). Las zonas (§4) y las sesiones tipo (§5) sirven para los dos.
+Road riding, mountain biking, or indoor training serve two purposes: **supporting running** (§§1–7) or **training for cycling itself** (§8). The zones (§4) and sample workouts (§5) apply to both.
 
-**Contenido:** 1. Cuándo usarla (corredor) · 2. Cuándo no · 3. Equivalencia de carga · 4. Zonas de FC · 5. Sesiones tipo · 6. Programación en un plan de running · 7. Reglas · 8. Ciclismo como deporte propio
+**Contents:** 1. When to use it (runners) · 2. When not to use it · 3. Comparing cycling and running load · 4. Heart-rate zones · 5. Sample workouts · 6. Scheduling rides in a running plan · 7. Practical rules · 8. Cycling as a main sport
 
-> **Principio rector (corredor)**: la bici es el mejor cross-training cardiovascular. **No sustituye** el running para mejorar el running, pero **mantiene el motor aeróbico** cuando no se puede o no conviene correr, y permite acumular volumen aeróbico sin coste articular.
-
----
-
-## 1. Cuándo usar la bici
-
-| Contexto | Por qué tiene sentido |
-|----------|----------------------|
-| **Recovery activo** | Post-tirada larga o post-calidad. 30-45min muy suave. Activa circulación sin impacto. |
-| **Volumen aeróbico extra con menos impacto** | Atleta que tolera más trabajo aeróbico pero no más impacto. |
-| **Lesión que prohíbe correr** (impacto) | Puede mantener parte de la capacidad aeróbica si la lesión permite pedalear sin dolor. |
-| **Bloques de alto volumen** | Sustituir 1 rodaje fácil/semana por bici Z2 reduce daño muscular sin perder estímulo. |
-| **Atleta de trail con desnivel limitado en su zona** | Subidas en bici simulan demanda aeróbica de pierna en cuestas. |
-| **Calor extremo** | Bici en interior (rodillo) permite mantener calidad cuando fuera es inviable. |
-| **Fase de descarga** | 1 sesión de bici Z2 sustituye un rodaje suave, gestiona mejor la fatiga. |
-
-## 2. Cuándo NO usar la bici
-
-- En lugar de una **sesión clave de carrera** (calidad o tirada larga). La especificidad importa.
-- Como **único cross-training** si el objetivo es fuerza específica de carrera (entonces fuerza > bici).
-- Las **48h previas a una carrera importante**, salvo recovery muy suave (<30min Z1).
-- Si **ya hay 6+ sesiones de carrera/semana** con buena tolerancia: añadir bici puede ser exceso, mejor recuperar.
+> **Guiding principle for runners:** Cycling is the best form of cardiovascular cross-training. It **does not replace running** for improving running performance, but it **maintains aerobic fitness** when running is not possible or advisable, and allows more aerobic volume without the same stress on the joints.
 
 ---
 
-## 3. Equivalencia de carga bici ↔ carrera
+## 1. When to use cycling
 
-No conviertas horas de bici en kilómetros o minutos de carrera. Para sustituir un rodaje, conserva el propósito y ajusta la duración a la experiencia en bici y al esfuerzo percibido. Registra el tiempo y la intensidad por deporte: pedalear suma fatiga pero no demuestra tolerancia al impacto de correr.
+| Situation | Why it makes sense |
+|---|---|
+| **Active recovery** | After a long run or quality workout. Ride very easily for 30–45 min to promote circulation without impact. |
+| **Extra aerobic volume with less impact** | The athlete tolerates more aerobic work but not more impact. |
+| **Injury rules out running** (impact) | Cycling can help maintain some aerobic capacity if the athlete can pedal without pain. |
+| **High-volume blocks** | Replace 1 easy run per week with a Z2 ride to reduce muscle damage without losing the aerobic stimulus. |
+| **Trail runner with limited climbing terrain** | Cycling uphill can simulate the aerobic demands of uphill running on the legs. |
+| **Extreme heat** | Use an indoor trainer to maintain workout quality when outdoor training is impractical. |
+| **Deload** | Replace 1 easy run with a Z2 ride to manage fatigue. |
+
+## 2. When not to use cycling
+
+- In place of a **key running workout** (quality or long run). Specificity matters.
+- As the **only cross-training** when the goal is running-specific strength. In that case, prioritize strength work.
+- In the **48 h before an important race**, except for very easy recovery (<30 min in Z1).
+- If the athlete already tolerates **6+ runs per week**: adding a ride may be too much; prioritize recovery.
 
 ---
 
-## 4. Zonas de FC en bici vs carrera
+## 3. Comparing cycling and running load
 
-La FC máxima y el umbral pueden ser más bajos en bici que corriendo. La diferencia es individual.
-
-Reglas prácticas:
-
-- **No trasladar zonas de carrera a la bici.** Si el umbral en bici es menor, perseguir la misma FC puede exigir demasiado esfuerzo.
-- Si el dispositivo admite un perfil específico de bici, configurar zonas separadas.
-- **RPE es un buen complemento** en bici, especialmente al principio.
-- **Potencia**: si el atleta tiene un vatímetro de bici, puede definir zonas mediante el FTP (Functional Threshold Power), sin depender de la FC.
+Do not convert cycling hours into running kilometers or minutes. When replacing an easy run, keep the purpose and adjust duration to cycling experience and perceived effort. Record duration and intensity separately for each sport: cycling adds fatigue but does not demonstrate tolerance to running impact.
 
 ---
 
-## 5. Sesiones tipo
+## 4. Heart-rate zones in cycling versus running
 
-### Recovery spin — 30-45min
+Maximal and threshold heart rates may be lower on the bike than when running. The difference is individual.
 
-Después de tirada larga o calidad. FC muy baja, cadencia alta (~90 rpm), sin esfuerzo perceptible.
+Practical rules:
+
+- **Do not carry running zones over to cycling.** If the cycling threshold is lower, chasing the same heart rate can demand too much effort.
+- If the device supports a dedicated cycling profile, set separate zones.
+- **RPE is a useful cross-check** on the bike, especially at first.
+- **Power:** with a cycling power meter, the athlete can set zones using FTP (functional threshold power) without relying on heart rate.
+
+---
+
+## 5. Sample workouts
+
+### Recovery spin — 30–45 min
+
+After a long run or quality workout. Very low heart rate, high cadence (~90 rpm), and no noticeable strain.
 
 ```
-30-45min Z1-Z2 bajo, cadencia 85-95 rpm, terreno llano
-RPE: 2-3/10
-Objetivo: activar circulación, no estimular nada
+30–45 min in Z1 to low Z2, 85–95 rpm, flat terrain
+RPE: 2–3/10
+Goal: promote circulation without adding a training stimulus
 ```
 
-### Z2 largo — 80–120 min
+### Long Z2 ride — 80–120 min
 
-Sustituto de rodaje fácil. Útil en bloques de volumen o en lesión.
+An easy-run substitute. Useful during volume blocks or when injured.
 
 ```
-10min Z1 calentamiento progresivo
-60-100min Z2 estable, cadencia 80-90 rpm
-10min Z1 vuelta a la calma
-RPE: 4-5/10, conversación posible pero algo cortada
+10 min progressive warm-up in Z1
+60–100 min steady Z2, 80–90 rpm
+10 min cool-down in Z1
+RPE: 4–5/10, conversation possible but slightly broken
 ```
 
 ### Tempo / sweet spot — 65–71 min
 
-Estímulo de umbral sin impacto. Útil 1x/semana en fase específica si el atleta tolera bien la carga.
+Threshold stimulus without impact. Useful once a week in the specific phase if the athlete tolerates the load well.
 
 ```
-15min Z1-Z2 calentamiento
-3 × 10-12min en sweet spot (88-94% FTP o ~Z3 alta)
-   Entre bloques: 2 × 5min Z1 en total
-10min vuelta a la calma
+15 min warm-up in Z1–Z2
+3 × 10–12 min at sweet spot (88–94% FTP or roughly high Z3)
+    Between intervals: 2 × 5 min in Z1 total
+10 min cool-down
 ```
 
-### Intervalos VO2max — 52 min
+### VO2max intervals — 52 min
 
-Sustituto de series cuando hay lesión menor que prohíbe correr fuerte. Reproduce demanda aeróbica máxima.
-
-```
-15min Z1-Z2 calentamiento, incluidas 3 × 30s de aceleración
-5 × 3min @ 106-115% FTP (Z5)
-   Entre intervalos: 4 × 3min Z1 en total
-10min vuelta a la calma
-```
-
-### Long ride aeróbico — 2-4h (atleta avanzado, fin de semana)
-
-Volumen aeróbico grande sin coste articular. Útil en fases base, especialmente si el atleta es trail/ultra y tolera tiempos largos.
+Substitute for running intervals when a minor injury prevents hard running. Reproduces maximal aerobic demand.
 
 ```
-2-4h Z1-Z2 con terreno mixto
-Comer y beber como en carrera
-Cadencia 80-90 rpm en llano, libre en subidas
+15 min warm-up in Z1–Z2, including 3 × 30 s accelerations
+5 × 3 min at 106–115% FTP (Z5)
+    Between intervals: 4 × 3 min in Z1 total
+10 min cool-down
 ```
 
----
+### Long aerobic ride — 2–4 h (advanced athlete, weekend)
 
-## 6. Programación dentro del plan running
-
-### Como recovery (lo más común)
+High aerobic volume without the same joint stress. Useful in base phases, particularly for trail and ultra runners accustomed to long efforts.
 
 ```
-Lun:  Descanso
-Mar:  Series carrera
-Mié:  Rodaje Z2 corto carrera   (o sustituir por 60min bici Z2 si fatigado)
-Jue:  Tempo carrera
-Vie:  Recovery — 30min bici Z1
-Sáb:  Tirada larga
-Dom:  Recovery — 45min bici Z1 + core
-```
-
-### Bloque de volumen (ej: pre-ultra, atleta intermedio-avanzado)
-
-```
-Lun:  Descanso
-Mar:  Calidad carrera + 30min bici Z1 tarde
-Mié:  Rodaje Z2 carrera 60-75min
-Jue:  Tirada media fácil o sweet spot bici 65-71min
-Vie:  Descanso o bici muy suave
-Sáb:  Tirada larga carrera
-Dom:  Bici recovery 45min Z1 + fuerza
-```
-
-### Lesión que prohíbe correr (ej: fascitis plantar)
-
-Ejemplo de tres o cuatro salidas para quien ya tolera ese volumen y puede pedalear sin agravar la lesión. Al volver, valora por separado la capacidad aeróbica y la tolerancia al impacto.
-
-```
-Lun:  Descanso
-Mar:  Bici Z2 60min
-Mié:  Fuerza adaptada
-Jue:  Bici Z2 75-90min
-Vie:  Descanso
-Sáb:  Bici larga 90-150min
-Dom:  Bici recovery opcional
+2–4 h in Z1–Z2 on mixed terrain
+Eat and drink as on race day
+80–90 rpm on the flat; self-selected cadence uphill
 ```
 
 ---
 
-## 7. Reglas operativas
+## 6. Scheduling rides in a running plan
 
-1. **No correr y bici fuerte el mismo día.** Si toca, separar 6h y la bici suave.
-2. **Cadencia importa**: <70 rpm carga la pierna como fuerza pesada (sólo en bloques específicos). 80-95 rpm es lo neuromuscularmente análogo a carrera.
-3. **El sillín altera la pierna**: si el atleta empieza a hacer mucha bici, vigilar sensaciones en isquios/glúteos al volver a correr fuerte. Pueden notarse "rígidos" 1-2 sesiones.
-4. **Hidratación y combustible** son menos obvios en bici (no hay impacto que recuerde) — beber y comer igual que en carrera larga.
-5. **Postura/bike fit** importa si el atleta empieza a meter horas. Mal fit = lumbares/cervicales/rodilla. Si supera 3-4h/semana, vale la pena revisar.
-6. **MTB añade trabajo neuromuscular** (técnica, fuerza-explosiva en subidas cortas, bajadas). Para corredor de trail puede tener transferencia parcial.
+### For recovery (most common)
+
+```
+Mon: Rest
+Tue: Running intervals
+Wed: Short Z2 run (or substitute 60 min Z2 on the bike if fatigued)
+Thu: Tempo run
+Fri: Recovery — 30 min Z1 ride
+Sat: Long run
+Sun: Recovery — 45 min Z1 ride + core work
+```
+
+### Volume block (e.g., ultra build for an intermediate-to-advanced athlete)
+
+```
+Mon: Rest
+Tue: Quality run + 30 min Z1 ride later in the day
+Wed: 60–75 min Z2 run
+Thu: Medium-long easy run or 65–71 min sweet spot ride
+Fri: Rest or very easy ride
+Sat: Long run
+Sun: 45 min Z1 recovery ride + strength work
+```
+
+### Injury that rules out running (e.g., plantar fasciitis)
+
+Example with three or four rides for someone who already tolerates this volume and can pedal without aggravating the injury. On returning to running, assess aerobic fitness and impact tolerance separately.
+
+```
+Mon: Rest
+Tue: 60 min Z2 ride
+Wed: Modified strength work
+Thu: 75–90 min Z2 ride
+Fri: Rest
+Sat: 90–150 min long ride
+Sun: Optional recovery ride
+```
 
 ---
 
-## 8. Ciclismo como deporte propio
+## 7. Practical rules
 
-Para quien la bici pasa a ser el foco: marchas cicloturistas, gran fondo, MTB o simplemente rodar más y mejor. La lógica de planificación es la misma que en carrera (bloque + semana, progresión, revisión semanal; `methodology.md` §1–5).
+1. **Do not combine a run with a hard ride on the same day.** If both sports are scheduled, leave 6 h between sessions and keep the ride easy.
+2. **Cadence matters**: below 70 rpm loads the legs like heavy strength work (use only in specific blocks). The range of 80–95 rpm is closest to running in its neuromuscular demands.
+3. **Time in the saddle changes how the legs feel**: if cycling volume rises substantially, pay attention to hamstrings and glutes when resuming hard running. They may feel stiff for 1–2 workouts.
+4. **Hydration and fueling** are easier to overlook on the bike (there is no impact to remind the athlete). Drink and eat as on a long run.
+5. **Position and bike fit** matter as hours build. A poor fit can affect the lower back, neck, or knees. If riding exceeds 3–4 h per week, it is worth checking.
+6. **Mountain biking adds neuromuscular work** (handling, explosive power on short climbs, and descending). Some of that can transfer to trail running.
 
-### Referencia de intensidad
+---
 
-Sin zonas fiables, usa conversación y RPE. Reserva los tests para ciclistas con continuidad que toleren esfuerzos intensos y estén recuperados.
+## 8. Cycling as a main sport
 
-- **Con vatímetro**: FTP. Test de 20 min a tope regular → FTP ≈ 95 % de la potencia media. Repetir cada 6–8 semanas o cuando las sesiones se queden cortas.
-- **Sin vatímetro**: FC umbral de bici (test de 30 min: FC media de los últimos 20). Zonas de bici propias, nunca las de correr (§4).
+For athletes focused on cycling: organized rides, gran fondos, MTB, or simply riding more and better. Use the same planning workflow as for running (block and week, progression, weekly review; `methodology.md` §§1–5).
 
-| Zona (% FTP) | Uso |
+### Intensity benchmarks
+
+Without reliable zones, use the talk test and RPE. Reserve testing for well-recovered cyclists who train consistently and tolerate intense efforts.
+
+- **With a power meter**: FTP. Ride a 20-minute time trial at the hardest even effort they can sustain → FTP ≈ 95% of average power. Retest every 6–8 weeks or when workouts no longer provide enough stimulus.
+- **Without a power meter**: cycling threshold heart rate (30-minute test: average HR of the last 20 minutes). Use cycling-specific zones (§4).
+
+| Zone (% FTP) | Use |
 |---|---|
-| Z1 < 55 % | Recuperación |
-| Z2 56–75 % | Base aeróbica: la mayor parte del volumen |
-| Z3 76–87 % | Tempo, ritmo de marcha larga |
-| Sweet spot 88–94 % | Mucho estímulo de umbral con coste moderado |
-| Z4 95–105 % | Umbral |
-| Z5 106–120 % | VO2max |
-| Z6 > 120 % | Anaeróbico, sprints |
+| Z1 < 55% | Recovery |
+| Z2 56–75% | Aerobic base: most training volume |
+| Z3 76–87% | Tempo, long-event pace |
+| Sweet spot 88–94% | Strong threshold stimulus at moderate cost |
+| Z4 95–105% | Threshold |
+| Z5 106–120% | VO2max |
+| Z6 > 120% | Anaerobic work, sprints |
 
-### Volumen y semana
+### Volume and weekly structure
 
-- Progresa por **horas por semana**, ajustando la salida larga a la duración ya tolerada y a la recuperación. No añadas un incremento fijo.
-- Prioriza tiempo fácil. Ejemplos con continuidad: empieza con una sesión de calidad y añade otra solo si la tolera. Si la larga lleva tempo, cuenta como calidad.
+- Progress **hours per week**, adjusting the long ride based on what the athlete already tolerates and how they recover. Do not prescribe a fixed increase.
+- Prioritize easy time. For cyclists training consistently, start with one quality workout and add another only if they tolerate it. A long ride with tempo work counts as quality.
 
-| Salidas | Estructura |
+| Rides | Structure |
 |---|---|
-| **3** | Sweet spot o umbral · Fácil · Larga en Z2 |
-| **4** | + Z2 corta o, si encaja, VO2max o tempo |
-| **5** | + Z2 media; la larga puede llevar bloques de tempo |
+| **3** | Sweet spot or threshold · Easy · Long Z2 |
+| **4** | + Short Z2 or, if appropriate, VO2max or tempo |
+| **5** | + Medium-length Z2; the long ride can include tempo blocks |
 
-### Escaleras de progresión
+### Workout progressions
 
-| Sesión | Escalera |
+| Workout | Progression |
 |---|---|
-| **Sweet spot** | 3 × 10' → 3 × 15' → 2 × 20' → 2 × 30' → 60' continuo |
-| **Umbral** | 4 × 8' → 3 × 12' → 2 × 20' (rec. 5') |
-| **VO2max** | 5 × 3' → 5 × 4' → 6 × 4' (rec. igual al trabajo); o 3 × 13 × 30"/15" |
-| **Larga** | Duración hacia la de la marcha, con los últimos 30–60' en tempo en la fase específica |
+| **Sweet spot** | 3 × 10' → 3 × 15' → 2 × 20' → 2 × 30' → 60' continuous |
+| **Threshold** | 4 × 8' → 3 × 12' → 2 × 20' (5' recovery) |
+| **VO2max** | 5 × 3' → 5 × 4' → 6 × 4' (recovery equal to work time); or 3 × 13 × 30"/15" |
+| **Long ride** | Build toward event duration, with the final 30–60' at tempo during the specific phase |
 
-### Específico de marchas y MTB
+### Event-specific work for long rides and MTB
 
-- Puertos largos: ritmo por vatios o FC, no por sensaciones del principio. En marchas de más de 4 h, no pasar de ~85 % FTP en las subidas salvo en el final.
-- Comer y beber como en carrera larga (`methodology.md` §7): 60–90 g/h de hidratos desde la primera hora.
-- MTB: técnica de bajada y potencia corta en subidas explosivas; sesiones de 6–10 × 1' a tope en cuesta.
-- Taper: 7–10 días, volumen al 50–60 %, se mantiene algo de intensidad.
-- La fuerza pesada de pierna (`strength.md`) también mejora el rendimiento en ciclistas; en invierno, 2 sesiones por semana.
+- Long climbs: pace by watts or heart rate rather than how easy the opening effort feels. In events over 4 h, cap climbs at ~85% FTP except near the finish.
+- Eat and drink as for a long race (`methodology.md` §7): 60–90 g/h of carbohydrates from the first hour.
+- MTB: practice descending technique and short bursts of power up steep climbs; use workouts of 6–10 × 1' all-out uphill.
+- Taper: 7–10 days, volume at 50–60%, retaining some intensity.
+- Heavy lower-body strength work (`strength.md`) also improves cycling performance; do 2 workouts per week in winter.
