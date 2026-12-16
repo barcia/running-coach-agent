@@ -13,8 +13,8 @@ Bicicleta de ruta, MTB o rodillo, con dos usos: **apoyo al corredor** (§1–7) 
 | Contexto | Por qué tiene sentido |
 |----------|----------------------|
 | **Recovery activo** | Post-tirada larga o post-calidad. 30-45min muy suave. Activa circulación sin impacto. |
-| **Volumen aeróbico extra sin riesgo** | Atleta que quiere subir carga aeróbica pero ya está cerca del techo de impacto que tolera. |
-| **Lesión que prohíbe correr** (impacto) | Mantiene VO2max y umbral durante 3-8 semanas casi por completo si la dosis es adecuada. |
+| **Volumen aeróbico extra con menos impacto** | Atleta que tolera más trabajo aeróbico pero no más impacto. |
+| **Lesión que prohíbe correr** (impacto) | Puede mantener parte de la capacidad aeróbica si la lesión permite pedalear sin dolor. |
 | **Bloques de alto volumen** | Sustituir 1 rodaje fácil/semana por bici Z2 reduce daño muscular sin perder estímulo. |
 | **Atleta de trail con desnivel limitado en su zona** | Subidas en bici simulan demanda aeróbica de pierna en cuestas. |
 | **Calor extremo** | Bici en interior (rodillo) permite mantener calidad cuando fuera es inviable. |
@@ -31,23 +31,17 @@ Bicicleta de ruta, MTB o rodillo, con dos usos: **apoyo al corredor** (§1–7) 
 
 ## 3. Equivalencia de carga bici ↔ carrera
 
-No hay regla perfecta. Aproximaciones útiles:
-
-- **Tiempo equivalente, no kilómetros**: 1h de bici Z2 ≈ 30-40min de carrera Z2 en estímulo cardiovascular (la carrera tiene además componente de impacto/excéntrico que la bici no replica).
-- **Por TRIMP/duración**: si el registro ofrece una métrica de carga, compárala dentro de la misma fuente; si no, compara duración y FC media entre salidas similares.
-- **Regla práctica**: 1h de bici Z2 = 8-10 km equivalentes de carga aeróbica. Útil para gestionar el volumen semanal sin saturar.
-
-> Para un corredor, la bici es **infraestimulante por minuto** comparada con la carrera (menos masa muscular activa, menos coste neuromuscular). Necesita **más volumen** para obtener estímulo equivalente.
+No conviertas horas de bici en kilómetros o minutos de carrera. Para sustituir un rodaje, conserva el propósito y ajusta la duración a la experiencia en bici y al esfuerzo percibido. Registra el tiempo y la intensidad por deporte: pedalear suma fatiga pero no demuestra tolerancia al impacto de correr.
 
 ---
 
 ## 4. Zonas de FC en bici vs carrera
 
-**No son las mismas.** En bici la FC máxima suele ser **5-10 lpm más baja** que corriendo, porque la postura sentada y la masa muscular implicada limitan el gasto.
+La FC máxima y el umbral pueden ser más bajos en bici que corriendo. La diferencia es individual.
 
 Reglas prácticas:
 
-- **No usar las zonas de carrera para bici.** Subestiman el esfuerzo (parecerá que estás trabajando más fuerte de lo que estás).
+- **No trasladar zonas de carrera a la bici.** Si el umbral en bici es menor, perseguir la misma FC puede exigir demasiado esfuerzo.
 - Si el dispositivo admite un perfil específico de bici, configurar zonas separadas.
 - **RPE es un buen complemento** en bici, especialmente al principio.
 - **Potencia**: si el atleta tiene un vatímetro de bici, puede definir zonas mediante el FTP (Functional Threshold Power), sin depender de la FC.
@@ -66,7 +60,7 @@ RPE: 2-3/10
 Objetivo: activar circulación, no estimular nada
 ```
 
-### Z2 largo — 60-120min
+### Z2 largo — 80–120 min
 
 Sustituto de rodaje fácil. Útil en bloques de volumen o en lesión.
 
@@ -77,25 +71,25 @@ Sustituto de rodaje fácil. Útil en bloques de volumen o en lesión.
 RPE: 4-5/10, conversación posible pero algo cortada
 ```
 
-### Tempo / sweet spot — 45-60min
+### Tempo / sweet spot — 65–71 min
 
 Estímulo de umbral sin impacto. Útil 1x/semana en fase específica si el atleta tolera bien la carga.
 
 ```
 15min Z1-Z2 calentamiento
 3 × 10-12min en sweet spot (88-94% FTP o ~Z3 alta)
-   Recuperación: 5min Z1
+   Entre bloques: 2 × 5min Z1 en total
 10min vuelta a la calma
 ```
 
-### Intervalos VO2max — 35-45min
+### Intervalos VO2max — 52 min
 
 Sustituto de series cuando hay lesión menor que prohíbe correr fuerte. Reproduce demanda aeróbica máxima.
 
 ```
-15min Z1-Z2 calentamiento + 3 × 30s aceleración
-5 × 3min @ 105-115% FTP (Z5)
-   Recuperación: 3min Z1
+15min Z1-Z2 calentamiento, incluidas 3 × 30s de aceleración
+5 × 3min @ 106-115% FTP (Z5)
+   Entre intervalos: 4 × 3min Z1 en total
 10min vuelta a la calma
 ```
 
@@ -131,24 +125,24 @@ Dom:  Recovery — 45min bici Z1 + core
 Lun:  Descanso
 Mar:  Calidad carrera + 30min bici Z1 tarde
 Mié:  Rodaje Z2 carrera 60-75min
-Jue:  Tirada media + sweet spot bici 45min combinados o en días separados
-Vie:  Bici Z2 90-120min (sustituye rodaje, aumenta carga aeróbica)
+Jue:  Tirada media fácil o sweet spot bici 65-71min
+Vie:  Descanso o bici muy suave
 Sáb:  Tirada larga carrera
 Dom:  Bici recovery 45min Z1 + fuerza
 ```
 
 ### Lesión que prohíbe correr (ej: fascitis plantar)
 
-Mantener motor aeróbico durante 4-6 semanas con bici (3-4 sesiones/semana). Recuperación de fitness al volver es del 80-90% en 2-3 semanas si la dosis fue adecuada.
+Ejemplo de tres o cuatro salidas para quien ya tolera ese volumen y puede pedalear sin agravar la lesión. Al volver, valora por separado la capacidad aeróbica y la tolerancia al impacto.
 
 ```
-Lun:  Bici Z2 60min
-Mar:  Bici intervalos VO2max o sweet spot
-Mié:  Bici recovery 30min + fuerza completa
+Lun:  Descanso
+Mar:  Bici Z2 60min
+Mié:  Fuerza adaptada
 Jue:  Bici Z2 75-90min
-Vie:  Descanso o bici Z1 30min
+Vie:  Descanso
 Sáb:  Bici larga 90-150min
-Dom:  Bici recovery + fuerza
+Dom:  Bici recovery opcional
 ```
 
 ---
@@ -170,6 +164,8 @@ Para quien la bici pasa a ser el foco: marchas cicloturistas, gran fondo, MTB o 
 
 ### Referencia de intensidad
 
+Sin zonas fiables, usa conversación y RPE. Reserva los tests para ciclistas con continuidad que toleren esfuerzos intensos y estén recuperados.
+
 - **Con vatímetro**: FTP. Test de 20 min a tope regular → FTP ≈ 95 % de la potencia media. Repetir cada 6–8 semanas o cuando las sesiones se queden cortas.
 - **Sin vatímetro**: FC umbral de bici (test de 30 min: FC media de los últimos 20). Zonas de bici propias, nunca las de correr (§4).
 
@@ -185,13 +181,13 @@ Para quien la bici pasa a ser el foco: marchas cicloturistas, gran fondo, MTB o 
 
 ### Volumen y semana
 
-- La bici tolera mucho más volumen que correr (sin impacto): se progresa por **horas por semana**, y la salida larga crece ~30 min por semana hasta la duración objetivo.
-- Misma distribución que en carrera: ~80 % fácil, 2 sesiones de calidad.
+- Progresa por **horas por semana**, ajustando la salida larga a la duración ya tolerada y a la recuperación. No añadas un incremento fijo.
+- Prioriza tiempo fácil. Ejemplos con continuidad: empieza con una sesión de calidad y añade otra solo si la tolera. Si la larga lleva tempo, cuenta como calidad.
 
 | Salidas | Estructura |
 |---|---|
-| **3** | Sweet spot o umbral · VO2max o tempo · Larga en Z2 |
-| **4** | + Z2 corta o recuperación |
+| **3** | Sweet spot o umbral · Fácil · Larga en Z2 |
+| **4** | + Z2 corta o, si encaja, VO2max o tempo |
 | **5** | + Z2 media; la larga puede llevar bloques de tempo |
 
 ### Escaleras de progresión

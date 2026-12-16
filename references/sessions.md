@@ -21,13 +21,13 @@ Las sesiones de calidad se prescriben por **ritmo** (o potencia en trail si se p
 | **VO2max** | Ritmo de 3–5 km | 9 | Z5 al final de cada repetición |
 | **Velocidad** | Ritmo de 1.500 m o más rápido | — | No aplica |
 
-Actualiza los ritmos con cada carrera o test, y también cuando el atleta cumple los objetivos con RPE bajo de forma repetida: estaban flojos.
+Sin referencias fiables, prescribe por RPE y prueba del habla. Reserva el test para corredores con continuidad y buena recuperación. Revisa ritmos tras carreras o tests comparables, o cuando varias sesiones de desarrollo resultan más fáciles de lo previsto.
 
 ## 2. Cómo progresar
 
 - **Una palanca cada vez**: más volumen de trabajo, ritmo más rápido, recuperación más corta o más continuidad (menos cortes).
-- **Sube de peldaño** cuando la sesión sale con el RPE previsto o menos y el ritmo regular. **Repite el peldaño** si costó más de lo previsto. **Baja uno** solo si falló con buena disposición, o tras enfermedad.
-- Tras una descarga, retoma uno o dos peldaños por debajo del último.
+- **Sube de peldaño** en fase de desarrollo si el ritmo fue regular, el RPE el previsto o menor y recuperó bien. Si costó más, revisa la causa y repite o reduce. No subas durante una descarga o taper.
+- Tras una descarga, retoma según la recuperación, uno o dos peldaños por debajo si aún hay fatiga. Tras un parón, vuelve a calibrar. Las escaleras son ejemplos, no mínimos.
 - Cada escalera dura un bloque (4–8 semanas). Al cambiar de bloque, cambia de formato aunque el objetivo siga siendo el mismo.
 
 ## 3. Umbral y subumbral
@@ -74,7 +74,7 @@ Máximo 1 sesión por semana, en la fase específica de distancias cortas o como
 
 ## 5. Velocidad y fuerza neuromuscular
 
-Poco volumen, mucho efecto en economía. No cuentan como sesión dura.
+Para corredores habituados. Las rectas relajadas no suelen contar como sesión dura; valora la carga muscular de cuestas y repeticiones rápidas.
 
 - **Rectas**: 6–8 × 20" progresivas al final de 2 rodajes por semana, todo el año.
 - **Cuestas cortas**: 8–10 × 10–12" a tope en cuesta fuerte, recuperación completa (bajada andando + 1').
@@ -105,22 +105,23 @@ Se progresa por tiempo y por contenido, no solo por kilómetros. Límite habitua
 
 ## 8. Rodajes
 
-- **Rodaje**: FC con techo en Z2. Si ese techo obliga a andar en cuestas, se anda.
+- **Rodaje**: conversacional (RPE 2–4), con techo en Z2 si conoce sus zonas. Si hace falta andar en cuestas, se anda.
 - **Recuperación**: corto y muy suave, o sustituido por bici o natación.
 - **Con rectas**: ver §5.
 - **Con desnivel**: terreno ondulado sin buscar el ritmo; buen sustituto de una sesión de fuerza ligera para trail.
 
 ## 9. Semana tipo
 
-Puntos de partida; cambia los días según disponibilidad. «Calidad» es cualquier sesión de §3, §4 o §6.
+Ejemplos para corredores con continuidad. «Calidad» incluye §3, §4 y §6. Para principiantes y retornos, empieza por `athlete.md` en vez de rellenar esta tabla.
 
 | Días | Estructura |
 |---|---|
 | **3** | Calidad · Rodaje con rectas · Tirada larga |
-| **4** | Calidad · Rodaje con rectas · Calidad (subumbral) · Tirada larga |
+| **4** | Calidad · Rodaje con rectas · Rodaje o subumbral según tolerancia · Tirada larga |
 | **5** | Calidad · Rodaje · Calidad · Rodaje con rectas · Tirada larga |
 | **6** | Calidad · Rodaje · Subumbral · Recuperación · Rodaje con rectas · Tirada larga (con contenido en fase específica) |
 
 - Entre sesiones duras, al menos un día fácil. La tirada larga con contenido cuenta como sesión dura.
-- Con buena tolerancia demostrada: 2 sesiones de subumbral + tirada larga con contenido es una semana exigente que se puede sostener.
-- Fuerza: los días duros (después de la calidad, ver `strength.md`), para que los fáciles sigan siendo fáciles.
+- Si la tirada lleva calidad, sustituye una sesión dura de la tabla por un rodaje. Una tercera sesión dura requiere tolerancia demostrada y espacio para recuperar.
+- Varía el formato sin perder el objetivo; evita repetir una sesión idéntica más de dos semanas salvo progresión planificada.
+- Fuerza pesada: sigue `strength.md` §5 para elegir entre agruparla tras la calidad o separarla.
