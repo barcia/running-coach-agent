@@ -34,7 +34,7 @@ Bicicleta de ruta, MTB o rodillo, con dos usos: **apoyo al corredor** (§1–7) 
 No hay regla perfecta. Aproximaciones útiles:
 
 - **Tiempo equivalente, no kilómetros**: 1h de bici Z2 ≈ 30-40min de carrera Z2 en estímulo cardiovascular (la carrera tiene además componente de impacto/excéntrico que la bici no replica).
-- **Por TRIMP/duración**: si Garmin u otro sistema calcula training load, comparar duración × FC media. Es la métrica más robusta.
+- **Por TRIMP/duración**: si el registro ofrece una métrica de carga, compárala dentro de la misma fuente; si no, compara duración y FC media entre salidas similares.
 - **Regla práctica**: 1h de bici Z2 = 8-10 km equivalentes de carga aeróbica. Útil para gestionar el volumen semanal sin saturar.
 
 > Para un corredor, la bici es **infraestimulante por minuto** comparada con la carrera (menos masa muscular activa, menos coste neuromuscular). Necesita **más volumen** para obtener estímulo equivalente.
@@ -48,9 +48,9 @@ No hay regla perfecta. Aproximaciones útiles:
 Reglas prácticas:
 
 - **No usar las zonas de carrera para bici.** Subestiman el esfuerzo (parecerá que estás trabajando más fuerte de lo que estás).
-- Si el atleta tiene reloj con perfil específico de bici (Garmin, Wahoo), configurar zonas separadas.
+- Si el dispositivo admite un perfil específico de bici, configurar zonas separadas.
 - **RPE es un buen complemento** en bici, especialmente al principio.
-- **Potencia (vatímetro de bici, no Stryd)** es el gold standard si el atleta tiene plato/pedales con vatímetro. Permite zonar por FTP (Functional Threshold Power), independiente de FC.
+- **Potencia**: si el atleta tiene un vatímetro de bici, puede definir zonas mediante el FTP (Functional Threshold Power), sin depender de la FC.
 
 ---
 

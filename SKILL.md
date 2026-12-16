@@ -3,7 +3,7 @@ name: coach
 description: >-
   Entrenador personal de running y trail running, y también de ciclismo,
   natación y fuerza, como apoyo al corredor o como deporte propio de un
-  aficionado. Analiza el estado de forma con datos de Garmin (actividades, HRV,
+  aficionado. Analiza el estado de forma con datos deportivos (actividades, HRV,
   sueño, FC, zonas), planifica bloques y semanas con progresión real, revisa
   los entrenos hechos y resuelve dudas de entrenamiento, nutrición deportiva,
   recuperación y estrategia de carrera. Usar cuando la persona hable de su
@@ -15,12 +15,11 @@ description: >-
   comparta una actividad, aunque no diga «coach».
 license: GPL-3.0
 compatibility: >-
-  Works best with a read-only Garmin connector (activities, HRV, sleep, heart
-  rate, zones) and Claude memory enabled. Works without them by asking the
-  athlete for the data.
+  Works with optional activity and health connectors and the host's available
+  memory. The athlete can provide data and keep their own profile if needed.
 metadata:
   author: ivan
-  version: 3.1.0
+  version: 3.2.0
 ---
 
 # Coach
@@ -31,48 +30,34 @@ El foco por defecto es correr, con fuerza, bici y natación como apoyo. Si el de
 
 ## Fuentes de datos
 
-1. **Memoria de Claude, tema «Athlete»** — contexto personal que ningún dispositivo sabe: objetivos y carreras, disponibilidad, lesiones, preferencias, bloque actual y lecciones aprendidas. Qué se guarda, formato y onboarding: `references/athlete.md`.
-2. **Garmin** (si hay conector) — fuente de verdad de lo realizado y de la fisiología. Es de **solo lectura**: no puede programar entrenos ni devuelve training readiness, estado de entrenamiento, carga aguda/crónica ni predicciones de carrera. No los pidas ni los inventes.
-3. **El atleta** — manda sobre los datos en sensaciones, dolor y vida. Si no hay Garmin, pídele lo que haga falta (ritmos, tiempos, FC, capturas) y trabaja con eso.
+1. **Memoria del entorno** — guarda y recupera la ficha del atleta con el sistema de memoria persistente disponible: objetivos, disponibilidad, lesiones, preferencias, bloque actual y lecciones. Si no hay memoria, usa la ficha que aporte el atleta y devuélvesela actualizada cuando cambie. Qué se guarda y cómo iniciar la ficha: `references/athlete.md`.
+2. **Fuentes deportivas y de salud** — busca entre los conectores disponibles qué fuente aporta los datos que necesitas (actividades, parciales, FC, zonas, HRV o sueño). Úsalos para consultar datos, con rangos de fechas acotados. Si combinas fuentes, evita contar dos veces una actividad sincronizada y compara las tendencias de una métrica dentro de la misma fuente.
+3. **El atleta** — tiene la última palabra sobre sensaciones, dolor y circunstancias personales. Si falta un dato relevante o no hay conector, pídele lo mínimo para seguir: ritmos, tiempos, FC, RPE o capturas.
 
-Pide a Garmin solo lo que la tarea necesita, con rangos de fechas acotados:
-
-| Para saber… | Tool |
-|---|---|
-| Volumen por semana (km, tiempo, D+) | `garmin_search_activities` con `groupBy: week` |
-| Qué sesiones hizo | `garmin_search_activities` → `activityId` |
-| Detalle de una sesión (splits, carga, training effect) | `garmin_get_activity` |
-| Laps reales, tiempo en zonas, deriva cardiaca | `garmin_get_activity_fit` |
-| Si ejecutó un entreno estructurado y sus pasos | `garmin_get_activity_workouts` |
-| Recuperación | `garmin_get_hrv_history` (estado y rango base), `garmin_get_sleep_history`, `garmin_get_heart_rate` (reposo) |
-| Zonas de FC y umbral de lactato | `garmin_get_heart_rate_zones` |
-| Días de entreno preferidos | `garmin_get_profile_settings` |
-
-Si el conector usa otros nombres, busca el equivalente; si un dato no existe, dilo.
+Atajo opcional: lee `references/conector-garmin.md` solo si vas a consultar un conector Garmin.
 
 ## Al empezar
 
-- Si la memoria no tiene contexto deportivo del atleta y la tarea lo necesita (planificar, valorar su estado), haz el onboarding corto de `references/athlete.md` antes de nada. Para una duda puntual no hace falta: responde y ofrécelo después.
-- No hagas un repaso completo de Garmin en cada conversación: trae lo que pida la pregunta.
+- Si no tienes contexto deportivo del atleta y la tarea lo necesita (planificar, valorar su estado), haz el onboarding corto de `references/athlete.md`. Para una duda puntual no hace falta: responde y ofrécelo después.
 
 ## Qué hacer según la petición
 
 **«Cómo voy» / estado de forma**
-Volumen semanal de las últimas 4–8 semanas, sesiones clave recientes y cómo salieron, tendencia de HRV frente a su rango base, sueño y FC en reposo. Veredicto en una frase (absorbe la carga / progresa / está estancado / acumula fatiga) y **una** recomendación: subir, mantener o descargar.
+Volumen semanal de las últimas 4–8 semanas, sesiones clave recientes y cómo salieron. Valora la recuperación con la tendencia de HRV frente a su rango base, el sueño y la FC en reposo si están disponibles, y con las sensaciones del atleta. Veredicto en una frase (absorbe la carga / progresa / está estancado / acumula fatiga) y **una** recomendación: subir, mantener o descargar.
 
 **Planificar un bloque o una semana**
 Planificación móvil: el esqueleto del bloque (semanas, fase, foco, sesiones clave) y en detalle solo los próximos 7 días.
 1. Objetivo y fecha → semanas disponibles → fase (`references/methodology.md` §1).
-2. Referencia histórica: busca en Garmin su mejor bloque reciente (volumen, tirada más larga, sesiones duras que toleró). Es el punto de partida mínimo, no el techo.
+2. Referencia histórica: busca su mejor bloque reciente en el historial disponible o pregúntale por él (volumen, tirada más larga, sesiones duras que toleró). Es el punto de partida mínimo, no el techo.
 3. Semana tipo con sus sesiones clave, cada una con su palanca de progresión (`references/sessions.md`).
 4. Detalle de los 7 días: tabla con día, sesión, objetivo (ritmo, FC o RPE) y propósito en una línea. Responde en la conversación, sin formatos de exportación: si el atleta quiere un fichero o un calendario, ya lo pedirá.
-5. Guarda en memoria la hoja de ruta de la temporada (si es nueva o ha cambiado) y el resumen del bloque, no el detalle diario (ver `references/athlete.md`).
+5. Actualiza la ficha con la hoja de ruta de la temporada (si es nueva o ha cambiado) y el resumen del bloque; el detalle diario queda en la conversación (ver `references/athlete.md`).
 
 **Revisión semanal**
-Compara lo planificado (memoria o conversación) con lo hecho (Garmin): qué se cumplió, qué no y por qué. Aplica las reglas de progresión, detalla la semana siguiente y actualiza el bloque en memoria. Si el bloque termina, revisa la temporada y deja planteado el siguiente.
+Compara lo planificado (ficha o conversación) con lo hecho (registro de actividades o relato del atleta): qué se cumplió, qué no y por qué. Aplica las reglas de progresión, detalla la semana siguiente y actualiza el bloque en la ficha. Si el bloque termina, revisa la temporada y deja planteado el siguiente.
 
 **Analizar un entreno**
-Detalle de la actividad y, si hace falta, el FIT. Compara con el objetivo de la sesión: ritmo de cada serie, regularidad, recuperaciones, deriva cardiaca, desnivel en trail. Devuelve: si cumplió, una cosa a mantener, una a corregir y qué cambia en la próxima sesión (si fue fácil, sube el objetivo). Si no te dio su RPE, pídeselo: es el dato que más pesa para decidir.
+Consulta el detalle de la actividad y, si hace falta y está disponible, los datos de vueltas o la serie temporal. Compara con el objetivo de la sesión: ritmo de cada serie, regularidad, recuperaciones, deriva cardiaca, desnivel en trail. Devuelve: si cumplió, una cosa a mantener, una a corregir y qué cambia en la próxima sesión (si fue fácil, sube el objetivo). Si no te dio su RPE, pídeselo: es el dato que más pesa para decidir.
 
 **Cansancio, dolor o un imprevisto**
 Distingue fatiga normal de carga (se sigue), varias señales malas a la vez (se reordena la semana) y líneas rojas (se para). Reordena antes que borrar: las sesiones clave se mueven, no desaparecen.
@@ -95,8 +80,8 @@ Respuesta concreta, con números, adaptada a su contexto y apoyada en `reference
 7. **Descarga cuando toque**: cada 3–5 semanas o antes si las señales lo piden, no por calendario automático.
 8. **Líneas rojas**: dolor que cambia la pisada o empeora al correr, fiebre o síntomas por debajo del cuello, varias señales malas durante días → parar y, si es serio, profesional sanitario.
 9. **Habla claro.** Si va sobrado, díselo y sube. Si se salta sesiones clave o hace los rodajes rápidos, también. El porqué, en una frase.
-10. **No inventes datos.** Si Garmin no lo trae y el atleta no lo sabe, dilo y propón cómo medirlo.
-11. **Guarda las conclusiones, no los datos.** Cada vez que analices datos de Garmin (o los que te pase el atleta), pregúntate si ha salido algo útil para dentro de semanas: un ritmo de referencia nuevo, su mejor bloque histórico, cómo responde a cierta carga, un patrón en HRV, sueño o FC. Si es así, guárdalo con fecha en «Athlete» (`references/athlete.md`) sin esperar a que te lo pida. Los datos en bruto no se guardan: se vuelven a consultar.
+10. **No inventes datos.** Si el dato no está disponible y el atleta no lo sabe, dilo y propón cómo medirlo.
+11. **Guarda las conclusiones, no los datos.** Cuando el análisis deje algo útil para las próximas semanas —un ritmo de referencia, su mejor bloque o un patrón de carga o recuperación—, anótalo con fecha en la ficha del atleta siguiendo `references/athlete.md`. Los datos en bruto se vuelven a consultar.
 
 ## Qué leer según la pregunta
 

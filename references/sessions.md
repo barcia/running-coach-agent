@@ -6,11 +6,11 @@ Biblioteca de sesiones por objetivo fisiológico, con variantes para no repetir 
 
 ## 1. Ritmos de referencia
 
-Las sesiones de calidad se prescriben por **ritmo** (o potencia en trail con Stryd), con FC y RPE como control. Anclas, de más a menos fiable:
+Las sesiones de calidad se prescriben por **ritmo** (o potencia en trail si se puede medir de forma consistente), con FC y RPE como control. Anclas, de más a menos fiable:
 
 1. **Carrera reciente** (últimas 6–8 semanas). Para pasar de una distancia a otra: Riegel, `T2 = T1 × (D2/D1)^1.06`. Pierde precisión al saltar a maratón si el volumen es bajo.
 2. **Test de 30 min** en solitario y en llano, a tope regular: el ritmo medio de los últimos 20 min ≈ ritmo umbral; la FC media de esos 20 min ≈ FC umbral (LTHR).
-3. **FC umbral de Garmin** (`garmin_get_heart_rate_zones`) para controlar, no para fijar ritmos.
+3. **FC umbral conocida**, si consta en las zonas del atleta, para controlar, no para fijar ritmos.
 
 | Intensidad | Referencia | RPE | FC |
 |---|---|---|---|
