@@ -155,7 +155,7 @@ En natación la técnica explica más rendimiento que la forma física. Cada ses
 
 ### Referencia de intensidad: CSS
 
-Con el CSS de §5 en ritmo por 100 m:
+Sin CSS fiable, usa RPE y calidad técnica. Reserva el test para quien ya nada con continuidad y tolera esfuerzos intensos. Con tiempos en segundos, el ritmo CSS por 100 m es `(T400 − T200) / 2`:
 
 | Intensidad | Ritmo /100 m | Uso |
 |---|---|---|
@@ -164,10 +164,11 @@ Con el CSS de §5 en ritmo por 100 m:
 | Rápido | CSS − 3–6 s | VO2max, series cortas |
 | Sprint | A tope | 25–50 m con recuperación completa |
 
-Recalcular el CSS cada 6–8 semanas.
+Si se usa CSS, revisarlo cada 6–8 semanas en condiciones comparables.
 
 ### Estructura de sesión y semana
 
+- Al empezar o retomar, usa tramos fáciles con descansos suficientes para mantener la técnica. Los volúmenes siguientes son ejemplos para nadadores con continuidad.
 - Sesión: calentamiento (300–600 m) · técnica (200–400 m) · serie principal · vuelta a la calma (200 m). Total habitual de 2.000 a 3.500 m.
 - Frecuencia antes que volumen: 3 sesiones de 2.500 m mejoran más que 1 de 6.000 m.
 
@@ -179,7 +180,7 @@ Recalcular el CSS cada 6–8 semanas.
 
 ### Escalera de la serie CSS
 
-8 × 100 r15" → 10 × 100 r15" → 6 × 200 r20" → 4 × 300 r30" → 3 × 400 r30". Cuando sale toda a ritmo CSS con buena técnica, se sube de peldaño o se baja el CSS 1–2 s.
+8 × 100 r15" → 10 × 100 r15" → 6 × 200 r20" → 4 × 300 r30" → 3 × 400 r30". Avanza en fase de desarrollo si mantiene ritmo, técnica y buena recuperación. No cambies el CSS por una sola sesión.
 
 ### Aguas abiertas
 

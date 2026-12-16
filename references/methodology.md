@@ -34,7 +34,7 @@ Se planifica el bloque en grueso (semanas, fase, foco, sesiones clave) y la sema
 
 - **Base → específica**: volumen estable 3+ semanas, sin molestias, sesiones de umbral cumplidas con soltura.
 - **Específica → taper**: por calendario, contando hacia atrás desde la carrera.
-- Si a la base le faltan semanas, se acorta la base, no la específica: lo específico es lo que más rinde a corto plazo.
+- Si falta base para el plazo disponible, adapta la fase específica y revisa el objetivo antes de comprimir la carga.
 
 ---
 
@@ -44,13 +44,13 @@ Se planifica el bloque en grueso (semanas, fase, foco, sesiones clave) y la sema
 
 - No hay un porcentaje mágico. La regla del 10 % semanal no ha demostrado prevenir lesiones.
 - Lo que sí se asocia con más lesiones es **una sesión mucho más larga de lo habitual**: correr más de un 10 % por encima de la sesión más larga de los últimos 30 días aumenta el riesgo, y más cuanto mayor es el salto (Frandsen et al., 2025, más de 5.000 corredores).
-- Sube el volumen semanal según el historial: volver a un volumen ya tolerado puede ser rápido; superar el máximo histórico, despacio y con descargas.
+- Sube el volumen semanal desde la carga actualmente tolerada. Tras un parón, comprueba la respuesta a esfuerzos fáciles antes de acercarte al volumen histórico.
 
 ### Descargas
 
 - Cada 3–5 semanas de carga, o antes si se acumulan señales (§5).
 - Volumen al 60–70 % de la semana más alta del bloque; se mantiene algo de intensidad con menos volumen.
-- La semana siguiente puede volver directamente al volumen anterior a la descarga.
+- Recupera el volumen previo solo si el atleta ha asimilado la carga y la fase lo permite.
 
 ### Reparto semanal
 
@@ -68,7 +68,7 @@ En montaña la carga se mide por **tiempo y D+**, no por kilómetros. Para compa
 
 ### Distribución
 
-Los modelos polarizado (80/20) y piramidal dan resultados parecidos (Rosenblat et al., 2025). Lo que importa:
+Los modelos polarizado (80/20) y piramidal dan resultados parecidos (Rosenblat et al., 2025). Orientaciones para bloques de desarrollo con continuidad; en calibración o retorno puede ser todo fácil:
 
 - **75–90 % del tiempo en fácil** (Z1–Z2).
 - **10–25 % en calidad**, cada sesión con un propósito.
@@ -78,7 +78,7 @@ Los modelos polarizado (80/20) y piramidal dan resultados parecidos (Rosenblat e
 
 - **Base**: umbral y subumbral, cuestas, rectas.
 - **Específica**: ritmo de carrera; VO2max en 5K–media; tirada larga con contenido en media y maratón; back-to-back y montaña en trail.
-- **Siempre**: rectas y algo de umbral para no perderlo.
+- **Mantenimiento**: rectas y algo de umbral si ya los tolera y encajan en la fase.
 
 ### Herramientas de prescripción
 
@@ -116,9 +116,9 @@ Si tienes HRV, lee su **tendencia** frente al rango base personal, cuando esté 
 
 | Situación | Lectura | Acción |
 |---|---|---|
-| Media semanal dentro del rango, estable o subiendo | Absorbe la carga | Seguir el plan; si además las sesiones salen bien, **progresar** |
+| Media semanal dentro del rango, estable o subiendo | Compatible con buena recuperación | Seguir el plan de la fase si las sensaciones acompañan |
 | Un día bajo, tendencia estable | Ruido | Seguir el plan |
-| Media semanal por debajo del rango 3+ días | Recuperación insuficiente (no siempre por el entreno) | Pasar la sesión dura a un día mejor, recortar volumen fácil |
+| Media semanal por debajo del rango 3+ días | Posible recuperación insuficiente | Contrastar con sueño, sensaciones y rendimiento antes de ajustar |
 | Por debajo del rango + mal sueño + FC reposo alta + piernas mal | Fatiga real | Descarga de 3–5 días |
 
 En atletas muy entrenados la HRV puede perder sensibilidad. Combínala siempre con lo que diga el atleta.
@@ -238,4 +238,4 @@ Un buen taper mejora el rendimiento en torno a un 2–3 %.
 | Maratón | 2–3 semanas (primera, casi sin correr) |
 | Ultra trail | 2–4 semanas, según el daño de las bajadas |
 
-Para volver a la calidad: sin molestias, sueño normal, HRV en su rango y ganas de entrenar.
+Para volver a la calidad: sin molestias, sueño normal, ganas de entrenar y buena respuesta al trabajo fácil. Si hay HRV comparable, úsala como señal adicional, no como requisito.
