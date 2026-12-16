@@ -1,8 +1,10 @@
-# Fuerza y Core para Corredores
+# Fuerza y core
 
-Trabajo de fuerza generalista (gimnasio, casa) como apoyo al running de cualquier disciplina. Para fuerza específica de trail (excéntrico de bajadas, pliometría reactiva), ver `methodology.md` §6.
+Fuerza en gimnasio o en casa, con dos usos: **apoyo al corredor** (§1–8) o **objetivo propio** para quien quiere ganar fuerza, músculo o salud por sí misma (§9). Los ejercicios (§3) sirven para los dos.
 
-> **Principio rector**: la fuerza para correr no busca hipertrofia ni 1RMs altos como objetivo en sí. Busca **mejorar la economía de carrera**, **prevenir lesiones** y **mantener la calidad neuromuscular** especialmente en bloques de alto volumen.
+**Contenido:** 1. Por qué un corredor entrena fuerza · 2. Frecuencia por fase · 3. Ejercicios clave · 4. Bloques tipo · 5. Interferencia con running · 6. Reglas · 7. Casos especiales · 8. Específico de trail · 9. Fuerza como objetivo propio
+
+> **Principio rector (corredor)**: la fuerza para correr no busca hipertrofia ni 1RMs altos como objetivo en sí. Busca **mejorar la economía de carrera**, **prevenir lesiones** y **mantener la calidad neuromuscular** especialmente en bloques de alto volumen.
 
 ---
 
@@ -128,7 +130,7 @@ El "concurrent training" tiene un efecto de interferencia documentado: si fuerza
 - **No programar fuerza pesada el mismo día que una sesión de calidad de carrera**, salvo separación de >6h. Mejor en días alternos.
 - Si tiene que ser el mismo día: **primero la calidad de carrera**, luego fuerza al menos 6h después. Nunca al revés (fuerza primero deja la pierna sin chispa para series).
 - **No hacer fuerza pesada en piernas el día anterior a una tirada larga** o sesión clave. Sí torso o core.
-- **Evitar inmersión en agua fría inmediatamente post-fuerza** (atenúa hipertrofia, ver `methodology.md` §5). Sí está bien post-carrera.
+- **Evitar inmersión en agua fría inmediatamente post-fuerza** (atenúa la adaptación, ver `methodology.md` §5). Sí está bien post-carrera.
 - En semanas de descarga de carrera, mantener fuerza igual o incluso ligeramente más alta — se aprovecha el descanso de impacto.
 
 ### Estructura semanal modelo (atleta intermedio, 5 días/semana de carrera)
@@ -163,3 +165,57 @@ Dom:  Rodaje recovery                    + Fuerza pesada cuerpo entero (tarde)
 - **Vuelta de lesión**: empezar siempre por el lado sano y por estabilidad/propiocepción antes que carga. Validar simetría con single-leg hop test antes de volver a series.
 - **Bloque de altísimo volumen de carrera (ej: pre-ultra)**: reducir fuerza a 1x/semana de 30min, foco core + tobillo + glúteo medio. Mantener el patrón sin acumular DOMS.
 - **Sin material en casa**: peso corporal puede sostener fase base de un principiante. Sentadilla búlgara con mochila pesada, hip thrust al borde del sofá, calf raises a una pierna, planchas. Limita el techo de fuerza máxima — para un corredor recreativo es suficiente; para un competidor, en algún momento necesita gimnasio.
+
+---
+
+## 8. Específico de trail
+
+Lo que el corredor de montaña añade a lo anterior, sobre todo en la fase específica:
+
+| Tipo | Ejercicios | Frecuencia | Para qué |
+|------|-----------|------------|----------|
+| **Excéntrico** | Bajadas de escalón lentas, sentadilla excéntrica, curl nórdico | 1-2x/sem | Preparar cuádriceps e isquios para bajadas largas |
+| **Pliometría reactiva** | Saltos a una pierna, saltos laterales, multisaltos | 1-2x/sem | Rigidez de tobillo y reactividad en terreno irregular |
+| **Propiocepción** | Equilibrio a una pierna en superficie inestable, ojos cerrados | A diario, 5 min | Tobillo en terreno técnico |
+| **Subidas con carga** | Step-up alto con mochila, andar rápido en cinta inclinada | 1x/sem | Subidas largas andando |
+
+Las bajadas reales en montaña son el mejor excéntrico: en la fase específica, una salida por semana con bajadas largas sustituye parte del excéntrico de gimnasio.
+
+---
+
+## 9. Fuerza como objetivo propio
+
+Para quien quiere entrenar fuerza por sí misma: ganar fuerza, ganar músculo o salud a largo plazo, corra o no.
+
+### Principios
+
+- **Sobrecarga progresiva**: más carga, más repeticiones o más series con el tiempo.
+- **Regular el esfuerzo con RIR** (repeticiones en reserva): la mayoría de series a RIR 1–3, sin ir al fallo de forma sistemática.
+- **Según el objetivo**:
+
+| Objetivo | Reps | Series por grupo y semana | Descanso |
+|---|---|---|---|
+| Fuerza máxima | 1–6 al 80–90 % | 6–10 en los básicos | 2–4' |
+| Hipertrofia | 6–15 | 10–20 | 1–3' |
+| Salud general | 6–15 | 6–10 | 1–2' |
+
+- Cada grupo muscular, al menos 2 veces por semana.
+
+### Organización
+
+| Días | División |
+|---|---|
+| **2–3** | Cuerpo entero |
+| **4** | Torso / pierna × 2 |
+| **5–6** | Empuje / tirón / pierna, o torso / pierna + cuerpo entero |
+
+### Progresión
+
+- **Doble progresión**: rango de repeticiones (p. ej. 3 × 8–12). Cuando todas las series llegan al tope con RIR ≥ 1, se sube la carga un 2,5–5 % y se vuelve al principio del rango.
+- Bloques de 4–6 semanas con una semana de descarga (mitad de series, misma carga).
+- Test cada 8–12 semanas con un 1RM estimado (por ejemplo, el peso que permite 3–5 repeticiones a RIR 1), no con 1RM reales.
+
+### Si también corre
+
+- La interferencia (§5) importa más con hipertrofia de pierna que con torso: si correr es secundario, prioriza la fuerza; si no, mantén la pierna en mantenimiento.
+- Proteína: 1,6–2,2 g/kg/día repartidos en 3–5 tomas.

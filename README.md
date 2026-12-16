@@ -1,85 +1,38 @@
 # Coach Skill
 
-Agent skill for personalized running and trail running coaching, with optional support for complementary work (strength/core, cycling, swimming) as adjuncts to the main running goal. Analyzes fitness status, creates periodized training plans, provides post-workout feedback, and advises on nutrition, technique, and recovery.
+An agent skill for running and trail running coaching. It also coaches strength, cycling, and swimming, either alongside running or as goals in their own right. It assesses fitness and recovery, plans training blocks and the next seven days in detail, reviews workouts, and answers questions about nutrition and race strategy.
 
-Designed to be used with AI coding agents (Claude Code, Cursor, etc.) as a [skill](https://docs.anthropic.com/en/docs/agents-and-tools/claude-code/tutorials#create-custom-slash-commands). The agent reads `SKILL.md`, follows the instructions, and acts as a data-driven coach that adapts to each athlete's profile.
+## Install
 
-## What It Does
-
-| Capability | Description |
-|------------|-------------|
-| **Athlete profiling** | Structured onboarding and persistent athlete profile (ATHLETE.md) |
-| **Training plans** | Periodized plans (linear, block, funnel, reverse, undulating) with export to Garmin, iCal, or Markdown |
-| **Post-workout feedback** | Analyzes Garmin data vs planned session, gives actionable feedback |
-| **Status analysis** | Evaluates training load, HRV, recovery, and fitness trends |
-| **Tips & consulting** | Nutrition, technique, injury prevention, race strategy — adapted to athlete context |
-| **Cross-training** | Strength/core, cycling, and swimming as complementary work — loaded on demand |
-| **Profile updates** | Tracks goal changes, injuries, and evolving fitness over time |
-
-## Requirements
-
-- **[Coach Memory MCP](https://github.com/barcia/running-coach-memory-mcp)** — SQLite-based memory server for plans and semantic memory (RAG)
-
-### Companion skills (optional)
-
-- **`garmin`** — Read/write Garmin Connect data via the Python `garminconnect` library (activities, training status, HRV, scheduling workouts, etc.)
-- **`ical`** — Export training plans as `.ics` calendar files
-
-## Setup
-
-### 1. Install the Coach Memory MCP server
-
-Add to your MCP client configuration (Claude Desktop, Cursor, etc.):
-
-```json
-{
-  "mcpServers": {
-    "Coach Memory": {
-      "command": "uvx",
-      "args": [
-        "--python", "3.12",
-        "--from", "git+https://github.com/barcia/running-coach-memory-mcp",
-        "running-coach-memory-mcp"
-      ]
-    }
-  }
-}
-```
-
-### 2. Install the skill
-
-Clone the repo and register `SKILL.md` as a skill in your agent:
+Clone the repository and register the checkout as a skill in your agent, following the client's installation instructions:
 
 ```bash
-git clone git@github.com:barcia/running-coach-skill.git
+git clone https://github.com/barcia/running-coach-skill.git
 ```
 
-The skill path to register is `SKILL.md`.
+The entry point is [`SKILL.md`](SKILL.md), and the skill ID is `coach`. Keep [`references/`](references/) alongside `SKILL.md` if your client installs skills by copying or packaging their files. The coaching instructions and references are written in Spanish.
 
-## How It Works
+## Optional integrations
 
-On every interaction, the agent:
+| Integration | What it provides | Without it |
+|---|---|---|
+| Read-only Garmin connector | Activities, splits, heart rate, zones, HRV, and sleep, as available from the connector | The athlete provides the relevant data |
+| Claude memory | Athlete profile, goals, current block, and training insights under the **Athlete** topic | The coach provides an updated profile for the athlete to keep and reuse |
 
-1. **Loads the athlete profile** from `~/.local/share/coach/ATHLETE.md` (or runs onboarding if missing)
-2. **Fetches current status** via Coach Memory MCP (recent plans + memories)
-3. **Pulls Garmin data** if available, by invoking the `garmin` skill (no specific endpoints documented here — that skill owns the surface)
-4. **Detects intent** and follows the appropriate workflow (plan, feedback, analysis, tips, cross-training, or profile update)
-5. **Persists insights** — updates ATHLETE.md, saves memories, and manages plan lifecycle
+Garmin is used to review completed activities and recovery data. Version 3.1 does not schedule workouts in Garmin. The coach shares the detailed seven-day plan in the conversation.
 
-The methodology reference covers periodization models, volume/intensity management, load monitoring (ACWR), recovery (HRV, sleep), trail-specific adjustments, nutrition periodization, taper protocols, and post-race recovery. Cross-training references (strength, cycling, swimming) are loaded only when the athlete asks about those disciplines.
+## Upgrading from 2.0
 
-## Project Structure
+Version 3.1 no longer requires [Coach Memory MCP](https://github.com/barcia/running-coach-memory-mcp) or uses the local `ATHLETE.md` as its athlete profile. To carry over an existing profile, share the goals, constraints, current block, and useful insights you want to keep. See [athlete memory and onboarding](references/athlete.md) for what to include. Existing profiles and plans are not imported automatically.
 
-```
-├── SKILL.md                        # Agent skill definition (entry point)
-└── references/
-    ├── ATHLETE.md                  # Athlete profile template
-    ├── methodology.md              # Running/trail methodology reference
-    ├── onboarding.md               # New athlete onboarding process
-    ├── strength.md                 # Strength & core for runners (cross-training)
-    ├── cycling.md                  # Cycling as cross-training
-    └── swimming.md                 # Swimming as cross-training
-```
+If you rely on Coach Memory MCP, the old Garmin workout scheduling, or the iCal export workflow, you can still install [v2.0.0](https://github.com/barcia/running-coach-skill/tree/v2.0.0).
+
+## References
+
+- [Athlete profile, memory, and onboarding](references/athlete.md)
+- [Training methodology](references/methodology.md)
+- [Running sessions and progressions](references/sessions.md)
+- [Strength](references/strength.md), [cycling](references/cycling.md), and [swimming](references/swimming.md)
 
 ## License
 

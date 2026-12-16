@@ -1,8 +1,10 @@
-# Ciclismo como Cross-Training
+# Ciclismo
 
-Bicicleta de ruta, MTB o rodillo como apoyo al corredor. La bici es el mejor cross-training cardiovascular para un corredor: produce estímulo aeróbico real sin impacto.
+Bicicleta de ruta, MTB o rodillo, con dos usos: **apoyo al corredor** (§1–7) o **deporte propio** para quien le da más a la bici (§8). Las zonas (§4) y las sesiones tipo (§5) sirven para los dos.
 
-> **Principio rector**: la bici **no sustituye** el running para mejorar el running, pero **mantiene el motor aeróbico** cuando no se puede o no conviene correr. Y permite acumular volumen aeróbico extra sin coste articular.
+**Contenido:** 1. Cuándo usarla (corredor) · 2. Cuándo no · 3. Equivalencia de carga · 4. Zonas de FC · 5. Sesiones tipo · 6. Programación en un plan de running · 7. Reglas · 8. Ciclismo como deporte propio
+
+> **Principio rector (corredor)**: la bici es el mejor cross-training cardiovascular. **No sustituye** el running para mejorar el running, pero **mantiene el motor aeróbico** cuando no se puede o no conviene correr, y permite acumular volumen aeróbico sin coste articular.
 
 ---
 
@@ -48,7 +50,7 @@ Reglas prácticas:
 - **No usar las zonas de carrera para bici.** Subestiman el esfuerzo (parecerá que estás trabajando más fuerte de lo que estás).
 - Si el atleta tiene reloj con perfil específico de bici (Garmin, Wahoo), configurar zonas separadas.
 - **RPE es un buen complemento** en bici, especialmente al principio.
-- **Potencia (Stryd no, vatímetro de bici)** es el gold standard si el atleta tiene plato/pedales con vatímetro. Permite zonar por FTP (Functional Threshold Power), independiente de FC.
+- **Potencia (vatímetro de bici, no Stryd)** es el gold standard si el atleta tiene plato/pedales con vatímetro. Permite zonar por FTP (Functional Threshold Power), independiente de FC.
 
 ---
 
@@ -159,3 +161,52 @@ Dom:  Bici recovery + fuerza
 4. **Hidratación y combustible** son menos obvios en bici (no hay impacto que recuerde) — beber y comer igual que en carrera larga.
 5. **Postura/bike fit** importa si el atleta empieza a meter horas. Mal fit = lumbares/cervicales/rodilla. Si supera 3-4h/semana, vale la pena revisar.
 6. **MTB añade trabajo neuromuscular** (técnica, fuerza-explosiva en subidas cortas, bajadas). Para corredor de trail puede tener transferencia parcial.
+
+---
+
+## 8. Ciclismo como deporte propio
+
+Para quien la bici pasa a ser el foco: marchas cicloturistas, gran fondo, MTB o simplemente rodar más y mejor. La lógica de planificación es la misma que en carrera (bloque + semana, progresión, revisión semanal; `methodology.md` §1–5).
+
+### Referencia de intensidad
+
+- **Con vatímetro**: FTP. Test de 20 min a tope regular → FTP ≈ 95 % de la potencia media. Repetir cada 6–8 semanas o cuando las sesiones se queden cortas.
+- **Sin vatímetro**: FC umbral de bici (test de 30 min: FC media de los últimos 20). Zonas de bici propias, nunca las de correr (§4).
+
+| Zona (% FTP) | Uso |
+|---|---|
+| Z1 < 55 % | Recuperación |
+| Z2 56–75 % | Base aeróbica: la mayor parte del volumen |
+| Z3 76–87 % | Tempo, ritmo de marcha larga |
+| Sweet spot 88–94 % | Mucho estímulo de umbral con coste moderado |
+| Z4 95–105 % | Umbral |
+| Z5 106–120 % | VO2max |
+| Z6 > 120 % | Anaeróbico, sprints |
+
+### Volumen y semana
+
+- La bici tolera mucho más volumen que correr (sin impacto): se progresa por **horas por semana**, y la salida larga crece ~30 min por semana hasta la duración objetivo.
+- Misma distribución que en carrera: ~80 % fácil, 2 sesiones de calidad.
+
+| Salidas | Estructura |
+|---|---|
+| **3** | Sweet spot o umbral · VO2max o tempo · Larga en Z2 |
+| **4** | + Z2 corta o recuperación |
+| **5** | + Z2 media; la larga puede llevar bloques de tempo |
+
+### Escaleras de progresión
+
+| Sesión | Escalera |
+|---|---|
+| **Sweet spot** | 3 × 10' → 3 × 15' → 2 × 20' → 2 × 30' → 60' continuo |
+| **Umbral** | 4 × 8' → 3 × 12' → 2 × 20' (rec. 5') |
+| **VO2max** | 5 × 3' → 5 × 4' → 6 × 4' (rec. igual al trabajo); o 3 × 13 × 30"/15" |
+| **Larga** | Duración hacia la de la marcha, con los últimos 30–60' en tempo en la fase específica |
+
+### Específico de marchas y MTB
+
+- Puertos largos: ritmo por vatios o FC, no por sensaciones del principio. En marchas de más de 4 h, no pasar de ~85 % FTP en las subidas salvo en el final.
+- Comer y beber como en carrera larga (`methodology.md` §7): 60–90 g/h de hidratos desde la primera hora.
+- MTB: técnica de bajada y potencia corta en subidas explosivas; sesiones de 6–10 × 1' a tope en cuesta.
+- Taper: 7–10 días, volumen al 50–60 %, se mantiene algo de intensidad.
+- La fuerza pesada de pierna (`strength.md`) también mejora el rendimiento en ciclistas; en invierno, 2 sesiones por semana.
