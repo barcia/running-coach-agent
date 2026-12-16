@@ -1,4 +1,4 @@
-# Ficha del atleta: memoria y onboarding
+# Athlete: memoria y onboarding
 
 Qué guarda el coach sobre cada atleta, con qué formato y cómo conseguirlo la primera vez.
 
@@ -6,7 +6,7 @@ Qué guarda el coach sobre cada atleta, con qué formato y cómo conseguirlo la 
 
 ## Dónde vive
 
-Usa el sistema de memoria persistente disponible en el entorno. Recupera la ficha existente y actualízala en el mismo sitio. Si la memoria permite organizar por temas, usa una etiqueta reconocible, como «Ficha del atleta».
+Usa el sistema de memoria persistente disponible en el entorno. Recupera el perfil existente y actualízalo en el mismo sitio. Si la memoria permite organizar por temas, usa «Athlete».
 
 - Respeta el ámbito y los ajustes de privacidad de esa memoria, especialmente para lesiones, peso o condiciones de salud. Si un dato importante para entrenar no se pudo guardar, díselo al atleta.
 - Si no hay memoria persistente, reutiliza la ficha que aporte el atleta. Cuando cambie, muestra la ficha actualizada para que pueda guardarla y traerla a otra sesión.
@@ -38,7 +38,7 @@ Solo lo personal, duradero y que **ningún dispositivo sabe**:
 Corto y con fechas. Ejemplo ficticio:
 
 ```
-Ficha del atleta — act. 2025-03-16
+Athlete — act. 2025-03-16
 - Perfil: 32 años, 3 corriendo, viene de la natación. Nivel intermedio.
 - Objetivos: A — Media maratón local, 2025-06-08, sub 1:55. B — 10K de entrenamiento, 2025-04-27.
 - Disponibilidad: 4 días; tirada larga el sábado; miércoles solo 45 min.
